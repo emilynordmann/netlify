@@ -1,0 +1,9 @@
+/*-- scss:defaults --*/
+// psyTeachR dark theme: layered on Bootswatch darkly, as in the psyTeachR books
+$link-color: #248CFC;
+$code-color: #bb8acf;
+
+/*-- scss:rules --*/
+li code:not(.sourceCode) {
+  background-color: #FFFFFF33;
+}

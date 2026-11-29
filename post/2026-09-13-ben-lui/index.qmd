@@ -28,7 +28,7 @@ knitr:
 
 ## The short version
 
-![](ben-lui-infographic.png){fig-alt="Infographic for the Ben Lui and Beinn a' Chlèibh walk: headline stats (distance, ascent, total time and high point), a route map on OpenTopoMap tiles with the track coloured by gradient, direction arrows, labelled features in the margins and the three hardest sections marked, an elevation profile with heart rate, and a kilometre-by-kilometre difficulty strip."}
+![](ben-lui-infographic.png){fig-alt="Infographic for the Ben Lui and Beinn a' Chlèibh walk: headline stats (distance, ascent, total time and high point), a route map on OpenTopoMap tiles with the track coloured by gradient, direction arrows, labelled features in the margins and the three hardest sections marked, an elevation profile, and a kilometre-by-kilometre difficulty strip."}
 
 ```{r setup}
 library(tidyverse)
@@ -105,12 +105,12 @@ stage_intro <- function(i) {
 
 ## Where it was hard
 
-The profile of the whole day (the stages below zoom in on each part): height above sea level with the ground coloured underneath by gradient, my heart rate in red on the right-hand axis, the summit arrival times and the photo numbers. The three hardest 250 m sections are drawn as a thick rust stroke along the ground.
+The profile of the whole day (the stages below zoom in on each part): height above sea level with the ground coloured underneath by gradient, the summit arrival times and the photo numbers. The three hardest 250 m sections are drawn as a thick rust stroke along the ground.
 
 ```{r profile}
 #| fig-width: 11
 #| fig-height: 5.5
-#| fig-alt: "Elevation profile of the walk. The ground rises from about 200 m to Ben Lui at 1130 m by 4.6 km, drops to a bealach, climbs to Beinn a' Chlèibh at 916 m around 6.5 km and descends back to the start at 10.7 km. A coloured strip under the axis shows gradient, a red line shows heart rate, blue numbers mark photos, and the three hardest sections on the ridge of Ben Lui are drawn as a thick rust stroke."
+#| fig-alt: "Elevation profile of the walk. The ground rises from about 200 m to Ben Lui at 1130 m by 4.6 km, drops to a bealach, climbs to Beinn a' Chlèibh at 916 m around 6.5 km and descends back to the start at 10.7 km. A coloured strip under the axis shows gradient, blue numbers mark photos, and the three hardest sections on the ridge of Ben Lui are drawn as a thick rust stroke."
 
 # Hand-drawn labels: dx km along and dy m above the ground at dist
 profile_callouts <- tribble(
@@ -152,7 +152,7 @@ This graphic is the same idea kilometre by kilometre. Darker is harder (or highe
 ```{r strip}
 #| fig-width: 11
 #| fig-height: 4
-#| fig-alt: "Heat-map strip with one column per kilometre and rows for metres climbed, metres descended, minutes taken, heart rate and the combined difficulty score. Kilometres 4 and 5 on the ascent of Ben Lui are darkest."
+#| fig-alt: "Heat-map strip with one column per kilometre and rows for metres climbed, metres descended, minutes taken and the combined difficulty score. Kilometres 4 and 5 on the ascent of Ben Lui are darkest."
 
 munro_strip(track)
 ```
@@ -340,7 +340,7 @@ poster_map <- munro_map(track, reached, hard = hard, features = features,
   theme(legend.position = "none", plot.caption = element_blank())
 
 poster_profile <- munro_profile(track, segs, summits = reached, hard = hard,
-                                show_hr = TRUE, base_size = 16, label_size = 4.6,
+                                show_hr = FALSE, base_size = 16, label_size = 4.6,
                                 hard_labels = FALSE) +
   theme(legend.position = "none")
 

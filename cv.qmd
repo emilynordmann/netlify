@@ -1,0 +1,305 @@
+---
+title: "Curriculum vitae"
+toc: true
+toc-depth: 2
+toc-title: "Sections"
+---
+
+**Professor Emily Nordmann**\
+Email: <emily.nordmann@glasgow.ac.uk>\
+ORCiD: <https://orcid.org/0000-0002-0806-1081>
+
+*Last updated July 2026.*
+
+<!-- Converted from the Word CV (2026-07-23-cv.docx). To update, edit the text
+below directly: `##` lines are the main sections, `###` lines the sub-headings,
+and each `- ` line is one entry. -->
+
+## Present appointment
+
+College of Medical, Veterinary, and Life Sciences, University of Glasgow
+
+- Associate Dean of Learning and Teaching (July 2025 – present)
+
+School of Psychology and Neuroscience, University of Glasgow
+
+- Professor of Evidence-Informed Education (August 2025 – present)
+- Senior Lecturer (August 2021 – July 2025)
+- Lecturer (November 2018 – July 2021)
+
+## Employment history
+
+School of Psychology, University of Aberdeen
+
+- Lecturer (Scholarship, July 2015 – October 2018)
+- Teaching Fellow (January 2012 – July 2015)
+- Research Assistant (September 2008 - January 2012)
+
+## Academic qualifications
+
+### Formal qualifications
+
+- Postgraduate Certificate in Teaching and Learning in Higher Education (e-learning), University of Aberdeen (September 2014 – July 2016)
+- Doctor of Philosophy (Science), *The nature of lexical representations in language production,* University of Aberdeen (September 2008 – February 2013)
+- MA (Hons) Psychology – 2:1, University of Edinburgh (September 2004 – June 2008)
+
+### Training and CPD
+
+- Glasgow Excels (April2 2025)
+- Coaching Mindset (August 2025)
+- Future Leaders’ Programme (September 2023 – May 2024)
+- Recruitment and Selection (September 2022)
+- How to be an effective mentor (March 2022)
+- Challenging and effective conversations (January 2022)
+
+## Esteem indicators
+
+### Fellowships
+
+- Principal Fellowship, AdvanceHE (November 2024)
+- Fellowship, Higher Education Academy (July 2016)
+
+### External awards
+
+- Times Higher Education Awards – shortlisted for Best EDI Initiative for Rainbow Office Hours (2025)
+- Higher Education Teacher of the Year, Division of Academic, Researchers, and Teachers in Psychology, British Psychological Society (2020)
+
+### Internal awards
+
+- MVLS Equality, Diversity, and Inclusion Team Award (2024)
+- Best Practice in Online Learning, University of Glasgow SRC Teaching Awards (2023)
+- Best College Teacher, College of Science and Engineering, University of Glasgow SRC Teaching Awards (2021)
+- Individual Excellence in Teaching Award, College of Science and Engineering, University of Glasgow (2020)
+- Best Inclusive Practice in Education, University of Glasgow SRC Teaching Awards (2020)
+- LGBTQ+ Staff Role Model, Aberdeen University LGBTQ+ Student Forum (2018)
+- Best Lecturer, Aberdeen University Students’ Association Student-Led Teaching Awards (2017)
+- LGBTQ+ Staff Role Model, Aberdeen University LGBTQ+ Student Forum (2017)
+- University of Aberdeen College of Life Sciences and Medicine Excellence in Teaching Award (2015).
+
+## Teaching & related administration
+
+### Teaching experience
+
+- Small group teaching across all levels of undergraduate and postgraduate conversion programmes (face-to-face and online) including teaching statistics using R and reproducible research practices;
+- Undergraduate and postgraduate research project supervision;
+- Lecture topics include Study Skills, Cognitive Psychology, Individual Differences, Research Methods and Statistics
+
+### Current teaching-related administrative and leadership roles
+
+- College lead for Curriculum for Life
+- MVLS ECDP Champion (LTS)
+- Lead of Recording of Teaching Policy Implementation Working Group
+- Mentor to multiple LTS staff
+- Member of the Student Outcomes Review Board
+- Member of LTDF, SoTL, and TEA funding/award panels
+
+### Previous administrative and leadership roles
+
+- Convenor of Transitions Working Group
+- Deputy Director of Education for the School of Psychology and Neuroscience
+- Chair of School of Psychology and Neuroscience Learning & Teaching Committee
+- Level 1 Psychology Year Lead (~600 students)
+- Member of Hybrid Teaching Working Group
+- Member of Flexible Submission Working Group
+- School Quality Assurance Officer
+- Open day coordinator
+- Course lead for MSc Conversion course Research Methods (face-to-face and online, ~400 students)
+- Course lead for SFC Upskilling Microcredential Applied Data Skills
+- Founder and lead of LGBTQ+ Psychology Network
+
+## Research and related administration
+
+### Research-related administrative and leadership roles
+
+- Co-chair of Association of Learning Technology Conference (Glasgow, 2025)
+- Co-lead of Bright Club Glasgow (academic comedy public engagement, 2024 – present)
+- Head of Pedagogy and Education Research Unit (2022-2024)
+
+### PhD Students
+
+- Gabi Lipan (September 2017 – August 2021). Mind the Gap: An investigation into factors influencing student, academic and employer expectations and perceptions of graduate attributes.
+
+- Jennifer Mattschey (2015 – 2019). The locus of the bilingual advantage.
+
+### Selected publications
+
+- Bartlett, J. E., Mahrholz, G., & **Nordmann, E**. (2026). Practice what you preach: Designing student assignments that advance open and reproducible science. *Advances in Methods and Practices in Psychological Science*. <https://doi.org/10.31219/osf.io/jb72d_v1>
+- **Nordmann, E**., & MacKay, J. R. D. D. (2026). Lecture capture as Universal Design for Learning: A post-pandemic scoping review. *Current Opinion in Physiology.* <https://doi.org/10.35542/osf.io/agxbj_v1>
+- Robertson, A. E., Creaven, A., Ahern, E., Button, K. S., & Nordmann, E. (2026). How to supervise open and efficient student research. *In C. Pennington & M. Pownall (Eds.), Teaching open science.* Edward Elgar Publishing.
+- Toivo, W., **Nordmann, E**., Hutchison, J., Browitt, A., MacKay, J.R.D. (in press). “The best year” / “I struggled with everything”: Widening participation experiences of pandemic online learning. *British Educational Research Journal*. <https://doi.org/10.1002/berj.70084>
+- Pownall, M., Soicher, R. N., & **Nordmann, E**. (2025). Open Research as an Ally to Teaching and Scholarship-Track Academics. *Journal of Perspectives in Applied Academic Practice*, *13*(2). <https://doi.org/10.56433/dxhss233>
+- **Nordmann, E**., Hronska, B., & MacKay, J. R. (2025). How do higher education staff understand the terms hybrid, hyflex and blended learning? Choice, modality and uncertainty. *Research in Learning Technology*, *33*. <https://doi.org/10.25304/rlt.v33.3353>
+- Horlin, C., Hronska, B., & **Nordmann, E.** (2024). I can be a “normal” student: The role of lecture capture in supporting disabled and neurodivergent students’ participation in higher education. *Higher Education*, 1-18. <https://doi.org/10.1007/s10734-024-01201-5>
+- Pownall, M., Pennington, C. R., Norris, E., Juanchich, M., Smailes, D., Russell, P. S., ... & Clark, K. (2023). Evaluating the pedagogical effectiveness of study preregistration in the undergraduate dissertation: A Registered Report. *Advances in Methods and Practices in Psychological Science*. <https://doi.org/10.1177/25152459231202724>
+- PsyTeachR Team (2022). Open-source tutorials benefit the field. *Nature Reviews Psychology* 1, 312–313. <https://doi.org/10.1038/s44159-022-00058-8>
+- **Nordmann**, E., McAleer, P., Toivo, W., Paterson, H., & DeBruine, L. M. (2022). Data visualisation using R, for researchers who don't use R. *Advances in Methods and Practices in Psychological Science*. <https://doi.org/10.1177/25152459221074654>
+- **Nordmann**, E., Hutchison, J., & MacKay, J. R. D. (2021). Lecture rapture: The place and case for lectures in the new normal. *Teaching in Higher Education*. <https://doi.org/10.1080/13562517.2021.2015755>
+- MacKay, J. R. D., **Nordmann**, E., Murray, L., Browitt, A., Anderson, M., & Hutchison, J. (2021). The cost of asking ‘say that again?’: a social capital theory view into how lecture recording supports widening participation. *Frontiers in Education*. <https://doi.org/10.35542/osf.io/t7e5q>
+- Kuepper-Tetzel, C. E., & **Nordmann**, E. (2021). Watch Party Lectures: Synchronous Delivery of Asynchronous Material. *Journal of Learning Development in Higher Education*. <https://doi.org/10.47408/jldhe.vi22.696>
+- **Nordmann**, E., Clark, A., Spaeth, E., & MacKay, J. R. D. (2021). Lights, camera, active! Appreciation of active learning predicts positive attitudes towards lecture capture. *Higher Education*. <https://doi.org/10.1007/s10734-020-00674-4>
+- **Nordmann**, E., Horlin, C., Hutchison, J., Murray, J., Robson, L., Seery, M., & MacKay, J. R. D., Dr. (2020). 10 simple rules for supporting a temporary online pivot in higher education. *PLOS Computational Biology.* <https://doi.org/10.1371/journal.pcbi.1008242>
+- **Nordmann**, E., Kuepper-Tetzel, C. E., Robson, L., Phillipson, S., Lipan, G., & Mcgeorge, P. (2020). Lecture capture: Practical recommendations for students and lecturers. *Scholarship of Teaching and Learning in Psychology.* <https://doi.org/10.31234/osf.io/sd7u4>
+- Irwin, A., Irvine, C. P., Bekes, B., & **Nordmann**, E. (2020). Investigating the impact of status and context on workplace incivility. *Journal of Further and Higher Education*. <https://doi.org/10.31234/osf.io/xd69z>
+- Irwin, A., **Nordmann**, E., & Simms, K. (2019). Stakeholder perception of student employability: Does the duration, type and location of work experience matter? *Higher Education,* 78 (5), 761-781. <https://doi.org/10.1007/s10734-019-00369-5>
+- **Nordmann**, E., Calder, C., Bishop, P., Irwin, A., & Comber, D. (2019). Turn up, tune in, don’t drop out: The relationship between lecture attendance, use of lecture recordings, and achievement at different levels of study. *Higher Education*, 77, 1065 – 1084. <https://doi.org/10.1007/s10734-018-0320-8>
+- **Nordmann**, E., & Jambazova, A.A. (2017). Normative data for idiomatic expressions. *Behavior Research Methods*, 1-18, <https://doi.org/10.3758/s13428-016-0705-5>
+- **Nordmann**, E., Cleland, A. A., & Bull, R. (2014). Familiarity breeds dissent: Reliability analyses for British-English idioms on measures of familiarity, meaning, literality, and decomposability. *Acta Psychologica*, 149, 87-95. <https://doi.org/10.1016/j.actpsy.2014.03.009>
+- **Nordmann**, E., Cleland, A.A., & Bull, R. (2013). Cat got your tongue? Using the tip-of-the-tongue state to investigate idiom production. Cognitive Science, 37 (8), 1553-1564.
+
+### Selected pre-prints
+
+- **Nordmann, E.** (2026, July 3). Ten Simple Rules for Inclusively Supporting Attendance and Engagement in Higher Education. <https://osf.io/preprints/edarxiv/3pd6s_v2>
+- Horlin, C., Sandtvos, A., Venson, R., McDougall, L., Hacking, K., & **Nordmann, E.** (2024, February 20). Category is... Staff and student experiences of Rainbow Office Hours. <https://doi.org/10.35542/osf.io/f9r5k>
+- Pownall, M., Blundell-Birtill, P., **Nordmann, E**., Sutherland, E., & Harris, R. (2022). Connected, Active, and Accessible: Student Perceptions of the Future of Teaching and Learning in Psychology. <https://doi.org/10.31234/osf.io/csznw>
+- McAleer, P., Stack, N., Woods, H., DeBruine, L. M., Paterson, H., **Nordmann, E**., … Barr, D. J. (2022). Embedding Data Skills in Research Methods Education: Preparing Students for Reproducible Research. <https://doi.org/10.31234/osf.io/hq68s>
+- Jarvis, N., & **Nordmann, E**. (2022). Blended Learning Experiences of LGBTQ+ and Neurodivergent Students: A mixed-methods study. <https://doi.org/10.35542/osf.io/xhpwe>
+
+### Open educational resources
+
+- [Intro to ChatGPT](https://sway.office.com/p3A96vxXue9qqeFF)
+- How to study
+- Using evidence
+- Missing history of psychology
+- [Rainbow Office Hours: A practical guide for staff](https://sway.office.com/hSpLcl1kiW6WtRva)
+- Decolonising the curriculum: Slaves voyages data visualisation tutorial
+- [PsyTeachR: Level 1 Data Skills](https://psyteachr.github.io/data-skills-v1/)
+- [PsyTeachR: Fundamentals of Quantitative Analysis](https://psyteachr.github.io/quant-fun-v2/)
+- [PsyTeachR: Applied Data Skills](https://psyteachr.github.io/ads-v1/)
+- [PsyTeachR: Data Visualisation Using R for Researchers who don’t Use R](https://psyteachr.github.io/introdataviz/)
+- [Lecture capture: Practical recommendations for students and lecturers](https://osf.io/esd2q/files/)
+- [Using R and pre-registration to teach reproducible research](https://www.esplat.org/post/using-r-and-pre-registration-to-teach-reproducible-research)
+- [QAA Widening Participation with Lecture Recording](https://www.enhancementthemes.ac.uk/completed-enhancement-themes/evidence-for-enhancement/student-engagement-and-demographics/widening-participation-with-lecture-recording)
+- [Lecture Recording Policy Development Workshop](https://figshare.edgehill.ac.uk/articles/educational_resource/Lecture_Recording/25712364/2?file=45967548)
+
+### Invited keynotes, talks, and workshops on the topic of lecture capture
+
+- **Keynote** for University of Leeds Digital Education Festival (July 2026)
+- Talk given for University of Edinburgh (June 2025)
+- Talk for School of Biomedical Science, University of Leeds (May 2025)
+- Talk for Imperial College London maths & stats seminar series (February 2025)
+- **Keynote** for Sheffield Hallam Learning & Teaching Conference (December 2024)
+- Talk for Jisc and Echo360 (November 2024)
+- Talk for St Andrews’ psychology seminar series (October 2024)
+- Talk for Queen’s University Belfast, Medical Education Conference (January 2024)
+- Workshop for Queen’s University Belfast, Lecture Capture Policy Group (January 2024)
+- Talk for University of Southampton, Learning & Teaching Conference (September 2023)
+- **Keynote** for University of Reading Annual Teaching & Learning Conference (July 2023).
+- Annual Disability Lecture, University of Cambridge (April 2023).
+- **Keynote** Queen’s University Belfast L&T Conference (January 2023).
+- **Keynote** for Navitas Europe Learning and Teaching Conference (October 2022).
+- Echo360: Developing Inclusive Educational Practices with Video-Based Learning (December 2021).
+- **Keynote** for Queen’s University Belfast L&T Conference (September 2021)
+- **Keynote** for University of Amsterdam L&T Conference (June 2021).
+- Workshop for AbLE network, Abertay University (April 2020).
+- **Keynote** for Opencast Summit, Ghent University, Belgium (February 2020).
+- **Keynote** for eduhub days 2020, University of Bern, Switzerland (January 2020).
+- Talk given at University of Ljubljana (September 2019).
+- Talk given at University of Strathclyde lecture capture evaluation workshop (September 2019).
+- Talk given at Solihull College & University Centre Annual Higher Education Development Conference (June 2019).
+- **Keynote** given at Media & Learning Conference, Leuven, Belgium (June 2019).
+- Seminar given at Language and Cognition Seminar Series, University College London (March 2019).
+- Talk given at University of Edinburgh lecture capture evaluation conference (January 2019).
+- Webinar given for Echo360 webinar series (December 2018).
+- Workshop given at Durham University Learning & Teaching Network (June 2018).
+- Talk given at Media & Learning Conference, Leuven, Belgium (June 2018).
+
+### Invited keynotes, talks, and workshops on the topic of teaching data skills & reproducibility
+
+- Talk given for King's College London Open Research Summer School (July 2026)
+- Talk given for UK Conference on Teaching Statistics (June 2025)
+- Talk given for School of Psychology, University of Leeds (May 2025)
+- Workshop given for APS Annual Convention, San Francisco (May 2024)
+- **Keynote** for Get Published! Student Conference, Oxford Brookes (April 2024)
+- Talk given for University of Edinburgh (March 2024)
+- Seminar given for Mary Immaculate College, Limerick (March 2024)
+- Talk given for University of York (February 2024)
+- Talk given for University of Bath (July 2023)
+- Talk given for University of Westminster, RIOT Club (December 2022).
+- Talk given for Live from Lucy, University of Cambridge (December 2021).
+- Talk given for Solent University seminar series. July 2021.
+- Talk given for Teaching R in Psychology workshop, Lancaster University (July 2021).
+
+### Invited keynotes, talks, and workshops – other
+
+- **Keynote panel member** for AdvanceHE (July 2026)
+- Panel member for DataFest on AI and cognitive offloading (May 2026)
+- Evidence-Informed Education career talk given for Durham University (May 2026)
+- Teaching Track for Life. Talk given for T-FUN Network (May 2025)
+- Teaching study skills and data skills in the age of AI. Talk given for Strathclyde political science seminar series (January 2025)
+- Supporting Academic Integrity in the Age of AI. Talk given for Lovelace-Hodgkin Symposium on AI Ethics (October 2024)
+- Psychology of Swearing. **Keynote** for UWS Undergraduate Conference (April 2024).
+- Supporting Academic Integrity in the Age of AI. Talk given for University of Edinburgh (March 2024).
+- Psychology of Swearing. Seminar given for Mary Immaculate College, Limerick (March 2024)
+- From the ashes: Inclusive psychology as the new normal. **Keynote** for BPS DART-P CPD event (April 2021).
+- Designing an inclusive psychology programme for the new normal. Talk given for Keele Institute for Innovation and Teaching Excellence, Keele University (November 2020).
+- Meet the Experts (Emily Nordmann, Jill Mackay and Simon Horrocks). Digital Education Programme, Cardiff University (August 2020).
+
+### Peer review
+
+- Advances in Methods and Practices in Psychological Science
+- Computers and Education
+- FEBS Open Bio
+- Frontiers in Education
+- Higher Education
+- International Journal of Human-Computer Interaction
+- Scholarship of Teaching and Learning in Psychology
+- Psychology of Learning and Teaching
+
+### Public engagement and other publications
+
+- Nordmann, E. (2026) [Five ways academics can protect their annual leave](https://www.timeshighereducation.com/campus/five-ways-academics-can-protect-their-annual-leave). *Times Higher Campus*.
+- Nordmann, E. & Toivo, W. [What covid restrictions meant for participation and belonging.](https://wonkhe.com/blogs/what-covid-restrictions-meant-for-participation-and-belonging/) wonkHE.
+- Nordmann, E., Kuepper-Tetzel, C., Robson, L., MacKay, J., & Banas, K. (2024). [Banning lecture capture would not free students from loneliness](https://www.timeshighereducation.com/blog/banning-lecture-capture-would-not-free-students-loneliness). *Times Higher Education*.
+- Nordmann, E. [Lecture capture: a second chance?](https://www.bps.org.uk/psychologist/lecture-capture-second-chance) *The Psychologist.*
+- Nordmann, E. & Horlin, C. (2023). [Lecture recordings make for inclusive learning](https://wonkhe.com/blogs/lecture-recordings-make-for-inclusive-learning/). *wonkHE*
+- Horlin, C., Hronska, B., Nordmann, E.(May, 2023). [Lecture capture: An inclusive and flexible safety net for all.](https://thesedablog.wordpress.com/2023/05/17/lecture-capture-an-inclusive-and-flexible-safety-net-for-all/) *SEDA blog*
+- Nordmann, E., Toivo, W., O’Neill, R. (February, 2022). [New rules on lecture transcripts give academics an impossible choice](https://www.timeshighereducation.com/campus/new-rules-lecture-transcripts-give-academics-impossible-choice). *Times Higher Campus*
+- Nordmann, E. (December, 2021). [Second chances: why students love recorded lectures.](https://edtechnology.co.uk/comments/second-chances-why-students-love-recorded-lectures/) *Education Technology.*
+- Nordmann, E. & Kuepper-Tetzel, C. (November, 2021). [In praise of the ‘watch party’ – an update to the flipped learning model](https://www.timeshighereducation.com/campus/praise-watch-party-update-flipped-learning-model). *Times Higher Campus*
+- Horlin, C., Nordmann, E., & Cleland-Woods, H. (April, 2021). [Promoting community and inclusiveness to diverse and dispersed students](https://www.timeshighereducation.com/campus/promoting-community-and-inclusiveness-diverse-and-dispersed-students). *Times Higher Campus*
+- Nordmann, E. & McDougall, L. [4 ways to help students transition to university](https://www.tes.com/news/4-ways-schools-help-pupils-students-transition-university). *TES.*
+- [Interview for Education Technology](https://edtechnology.co.uk/latest-news/higher-education-on-demand-lecture-capture/)
+- [Interview for the Guardian](https://www.theguardian.com/education/2019/dec/04/the-netflixisation-of-academia-is-this-the-end-for-university-lectures) (December, 2019):
+- Nordmann, E. (June, 2019). [SciCurious Podcast Live](https://www.facebook.com/events/343448662931073/). *Glasgow Science Festival.*
+- Nordmann, E. (May, 2018). [The impact of a preprint](https://wonkhe.com/blogs/the-impact-of-a-preprint/). *wonkHE*
+- Nordmann, E. (May, 2018). [Capturing the lecture?](https://wonkhe.com/blogs/capturing-the-lecture/) *wonkHE*
+- Nordmann, E. (February, 2018). Bilingualism and Figurative Language. *Café Philosophique*
+- Nordmann, E. (May, 2017). The science of swearing. *May Fest, University of Aberdeen.*
+- Nordmann, E. (October, 2016). [Five f\*\*\*ing fascinating facts about swearing](https://theconversation.com/five-f-ing-fascinating-facts-about-swearing-66965). *The Conversation*
+- Nordmann, E. (August, 2016). Measuring bias. *Diva,* 58-59.
+- Nordmann, E. (May, 2016). Lost in Translation. *May Fest, University of Aberdeen.*
+- Nordmann, E. (June, 2015). Could your gay CV stop you getting a job? *Diva*, 42-43.
+
+## Research grants and collaborations
+
+### Funding and grants
+
+- Nordmann, E., Horlin, C., Robertson, A., Ghazli-Mohammed, Z. (August 2023, £512.50). EDI Network Launch & Networking. *MVLS College Equality Diversity and Inclusion Fund.*
+- Jack, E., Bock, M., **Nordmann, E.** (August 2023, £2952). Learning analytics dashboard and tutorials. Learning and Teaching Development Fund, University of Glasgow.
+- **Nordmann, E.,** Bartlett, J., Mahrholz, G., Alexander, C., Jack, E., & Bock., M. (August 2022, \$2000). Supporting the use of Echo360 analytic data for research purposes. *Echo360 e3 Grants.*
+- MacKay, J., **Nordmann, E**. & Hutchison, J. (October, 2019, £4600). Lecture capture and widening participation. *QAA Scotland Collaborative Cluster Funding.*
+- **Nordmann, E**. & Baylan, S. (September, 2019, £2632). *Making the Most of Lectures.* Learning and Teaching Development Fund, University of Glasgow.
+- **Nordmann, E.,** Morrow, L., Swingler, M., Cleland-Woods, H., McAleer, P., Dawydiak, D., Moxey, L., Wilson-Smith, K. (January, 2019, £2578.64) *Pay it back, feed it forward: a peer-led approach to supporting the effective use of feedback.* Learning and Teaching Development Fund, University of Glasgow.
+- Irwin, A. & **Nordmann, E.** (November, 2017, £5000). *The Human Factor in Agriculture: Introducing non-technical skills to UK Agriculture*. Impact, Knowledge Exchange and Commercialisation award, University of Aberdeen.
+- Poobalan, A. A., **Nordmann, E.,** & Comber, D. (May, 2017, £1500). *Lecture recording and its impact on lecture attendance and academic performance.* Medical Education Scholarship Programme, University of Aberdeen.
+- **Nordmann, E.,** Boerkoel, A., Irwin. A., Bishop, P., & Trinder, C. (April, 2017, £1050). *Telling tales: using student narratives to aid transition.* Learning and Teaching Enhancement Programme, University of Aberdeen.
+- **Nordmann, E.,** Irwin, A., & Perkins, P. (February, 2016, £77,338). Mind the Gap: An investigation into factors influencing student, academic and employer expectations and perceptions of graduate attributes. Skills Development Scotland and Scottish Graduate School of Social Science Co-funded ESRC Postgraduate Studentships.
+- **Nordmann, E.,** & Leiper, L. (October, 2015, £2250). *Enhancing Students’ Online Professionalism & Employability.* Learning and Teaching Enhancement Programme, University of Aberdeen.
+- **Nordmann, E.** (September, 2013). Grindley Grant for Conference Attendance, £500.
+
+## Professional activities beyond the University
+
+### External Examiner
+
+- BSc Psychology, University of Edinburgh (2023 – present)
+- BSc/MSci Psychology and Language Sciences, University College London (2022 – present)
+- B.A in Applied Social Sciences, Robert Gordon University (2018 –2022)
+
+### Teaching
+
+- Intro to R and Data Visualization – course taught for All of Us Researcher Academy, 2021-2024
+- Intro to Data Wrangling and Analysis Using R – course taught for All of Us Researcher Academy, 2021-2024
+
+### Consultancy
+
+- Queen’s University Belfast (2023-2024). Consultant for lecture capture policy development and implementation.

@@ -18,6 +18,7 @@ page-layout: full
 <a href="https://www.linkedin.com/in/prof-emily-nordmann-b2476967/" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
 <a href="https://scholar.google.co.uk/citations?user=-7Y95XAAAAAJ&hl" aria-label="Google Scholar"><i class="bi bi-google"></i></a>
 <a href="https://github.com/emilynordmann" aria-label="GitHub"><i class="bi bi-github"></i></a>
+<a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Nordmann%2C%20Emily%22&sort=newest" aria-label="Zenodo repository"><i class="bi bi-archive"></i></a>
 </p>
 </div>
 
@@ -31,7 +32,7 @@ Professor of Evidence-Informed Education at the University of Glasgow. My resear
 
 My leadership roles have centred around supporting those on the learning, teaching, and scholarship track. I am currently lead of the College of MVLS LTS Network and previously founded and led the Pedagogy and Education Research Unit in the School of Psychology and Neuroscience.
 
-I am based in the School of Psychology and Neuroscience. My teaching is varied although it centres on cognitive psychology and beginner data skills in R. I am a vocal advocate of open science and open educational resources, and as a member of the PsyTeachR team I have authored several open-access data skills books and tutorials.
+I am based in the School of Psychology and Neuroscience. My teaching is varied although it centres on cognitive psychology and beginner data skills in R. I am a vocal advocate of open science and open educational resources, and as a member of the PsyTeachR team I have authored several open-access data skills books and tutorials. My slides, teaching resources and other open materials are now available from my [Zenodo repository](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Nordmann%2C%20Emily%22&sort=newest).
 
 
 :::

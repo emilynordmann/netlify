@@ -308,7 +308,7 @@ munro_stage_line <- function(st) {
 # track faint, the stage in colour with direction arrows, its breaks and its
 # photo numbers. Tiles at zoom 15 unless the stage is long.
 munro_stage_map <- function(tr, from, to, photos = NULL, stops = NULL, summits = NULL,
-                            features = NULL, zoom = 15, pad = 0.15, margin = 0.55,
+                            features = NULL, zoom = 15, pad = 0.15, margin = 0.6,
                             cachedir = "../_tiles", type = "opentopo",
                             base_size = 12, label_size = 4) {
   rosm::register_tile_source(
@@ -332,9 +332,8 @@ munro_stage_map <- function(tr, from, to, photos = NULL, stops = NULL, summits =
 
   p <- ggplot() +
     annotation_map_tile(type = type, zoom = zoom, cachedir = cachedir, progress = "none") +
-    annotate("rect", xmin = xr[1], xmax = xr[2], ymin = -Inf, ymax = Inf, fill = "white", alpha = 0.2) +
-    annotate("rect", xmin = xlim[1], xmax = xr[1], ymin = -Inf, ymax = Inf, fill = munro_cols[["bg"]]) +
-    annotate("rect", xmin = xr[2], xmax = xlim[2], ymin = -Inf, ymax = Inf, fill = munro_cols[["bg"]]) +
+    annotate("rect", xmin = xr[1], xmax = xr[2], ymin = yr[1], ymax = yr[2], fill = "white", alpha = 0.2) +
+    munro_paper_frame(xr, yr, xlim) +
     annotate("rect", xmin = xr[1], xmax = xr[2], ymin = yr[1], ymax = yr[2],
              fill = NA, colour = munro_cols[["ink"]], linewidth = 0.5) +
     geom_path(data = p_tr, aes(x, y), colour = "white", linewidth = 3, lineend = "round", alpha = 0.7) +
@@ -369,14 +368,31 @@ munro_stage_map <- function(tr, from, to, photos = NULL, stops = NULL, summits =
                          xlim = xr, ylim = yr)
     }
   }
-  p <- p + munro_label_layers(feats, xr, yr, label_size = label_size, wrap = 14)
+  p <- p + munro_label_layers(feats, xr, yr, xlim = xlim, label_size = label_size, wrap = 14)
   p +
-    coord_sf(crs = sf::st_crs(3857), xlim = xlim, ylim = yr, expand = FALSE, default_crs = NULL,
-             clip = "off") +
+    coord_sf(crs = sf::st_crs(3857), xlim = xlim, ylim = yr, expand = FALSE, default_crs = NULL) +
     labs(caption = munro_map_key(stops, photos, "OpenTopoMap (CC BY-SA), © OpenStreetMap contributors")) +
     munro_theme(base_size = base_size) +
     theme(axis.title = element_blank(), axis.text = element_blank(), panel.grid = element_blank(),
-          plot.margin = margin(4, 30, 4, 30))
+          plot.margin = margin(4, 50, 4, 50))
+}
+
+# Paper over the label margins either side of the map window. The map is
+# clipped to its panel (unclipped, the paper spilled over the poster header),
+# and labels are centred in the margins so they fit inside it.
+munro_paper_frame <- function(xr, yr, xlim, band = 0) {
+  w <- diff(xr); h <- diff(yr)
+  x0 <- xlim[1] - w * band; x1 <- xlim[2] + w * band
+  list(
+    annotate("rect", xmin = x0, xmax = xr[1], ymin = yr[1] - h * band, ymax = yr[2] + h * band,
+             fill = munro_cols[["bg"]]),
+    annotate("rect", xmin = xr[2], xmax = x1, ymin = yr[1] - h * band, ymax = yr[2] + h * band,
+             fill = munro_cols[["bg"]]),
+    annotate("rect", xmin = xr[1], xmax = xr[2], ymin = yr[2], ymax = yr[2] + h * band,
+             fill = munro_cols[["bg"]]),
+    annotate("rect", xmin = xr[1], xmax = xr[2], ymin = yr[1] - h * band, ymax = yr[1],
+             fill = munro_cols[["bg"]])
+  )
 }
 
 # Caption line explaining the markers
@@ -445,13 +461,17 @@ munro_feature_fills  <- c("summit" = "#C0532B", "start" = "#FFFFFF", "hard" = "#
                           "note" = "#22302A")
 
 # Build the feature table: summits, start, hard bits, plus any extra rows
-munro_features <- function(tr, summits = NULL, hard = NULL, features = NULL) {
+munro_features <- function(tr, summits = NULL, hard = NULL, features = NULL,
+                           hard_label = c("one", "each", "none")) {
+  hard_label <- match.arg(hard_label)
+  hard_rows <- if (is.null(hard) || hard_label == "none") NULL
+    else if (hard_label == "each") hard |> transmute(label = paste0("Hard bit ", hard), lat, lon, kind = "hard")
+    else hard |> summarise(label = "The hard bits", lat = mean(lat), lon = mean(lon), kind = "hard")
   bind_rows(
     if (!is.null(summits))
       summits |> transmute(label = paste0(name, ", ", height, " m"), lat, lon, kind = "summit"),
     tr |> slice(1) |> transmute(label = "Start and finish", lat, lon, kind = "start"),
-    if (!is.null(hard))
-      hard |> transmute(label = paste0("Hard bit ", hard), lat, lon, kind = "hard"),
+    hard_rows,
     features
   ) |>
     munro_project()
@@ -460,37 +480,43 @@ munro_features <- function(tr, summits = NULL, hard = NULL, features = NULL) {
 # Margin labels for a map: each feature gets a slot in the left or right
 # margin (whichever side of the map centre it sits), a hand-drawn curved
 # leader with an arrowhead, and a marker. xr/yr is the map window (3857).
-munro_label_layers <- function(feats, xr, yr, label_size = 4.2, wrap = 16,
+munro_label_layers <- function(feats, xr, yr, xlim = NULL, label_size = 4.2, wrap = 14,
                                font = munro_font_hand, hand_size = 2) {
   if (is.null(feats) || !nrow(feats)) return(NULL)
   w <- diff(xr); h <- diff(yr)
+  if (is.null(xlim)) xlim <- xr + c(-1, 1) * w * 0.4
+  # Each label is centred in its margin (rather than growing outwards from
+  # the map edge), so it only gets cut if it is wider than the whole margin.
+  # The arrow starts just under the label and curves in to the feature.
   feats <- feats |>
     mutate(label = str_wrap(label, wrap),
            side = if_else(x < mean(xr), "left", "right")) |>
     group_by(side) |>
     arrange(desc(y), .by_group = TRUE) |>
     mutate(slot = row_number(), n_side = n(),
-           ly = yr[2] - h * 0.06 - (slot - 0.5) * (h * 0.88 / n_side),
-           lx = if_else(side == "left", xr[1] - w * 0.03, xr[2] + w * 0.03),
-           hjust = if_else(side == "left", 1, 0)) |>
+           ly = yr[2] - h * 0.08 - (slot - 0.5) * (h * 0.84 / n_side),
+           lx = if_else(side == "left", (xlim[1] + xr[1]) / 2, (xr[2] + xlim[2]) / 2),
+           ax = if_else(side == "left", lx + (xr[1] - xlim[1]) * 0.25,
+                                         lx - (xlim[2] - xr[2]) * 0.25),
+           ay = ly - h * 0.015) |>
     ungroup()
   left  <- feats |> filter(side == "left")
   right <- feats |> filter(side == "right")
   arr <- arrow(length = unit(7, "pt"), type = "open", angle = 25)
   list(
     if (nrow(left))
-      geom_curve(data = left, aes(x = lx, y = ly, xend = x, yend = y),
-                 colour = munro_cols[["ink"]], linewidth = 0.7, curvature = -0.25,
+      geom_curve(data = left, aes(x = ax, y = ay, xend = x, yend = y),
+                 colour = munro_cols[["ink"]], linewidth = 0.7, curvature = 0.3,
                  arrow = arr, lineend = "round"),
     if (nrow(right))
-      geom_curve(data = right, aes(x = lx, y = ly, xend = x, yend = y),
-                 colour = munro_cols[["ink"]], linewidth = 0.7, curvature = 0.25,
+      geom_curve(data = right, aes(x = ax, y = ay, xend = x, yend = y),
+                 colour = munro_cols[["ink"]], linewidth = 0.7, curvature = -0.3,
                  arrow = arr, lineend = "round"),
     geom_point(data = feats, aes(x, y, shape = kind, fill = kind), size = 4.2,
                colour = munro_cols[["ink"]], stroke = 0.8),
     scale_shape_manual(values = munro_feature_shapes, guide = "none"),
     scale_fill_manual(values = munro_feature_fills, guide = "none"),
-    geom_text(data = feats, aes(lx, ly, label = label, hjust = hjust),
+    geom_text(data = feats, aes(lx, ly, label = label), hjust = 0.5, vjust = 0,
               family = font, size = label_size + hand_size, colour = munro_cols[["ink"]],
               lineheight = 0.8)
   )
@@ -498,7 +524,7 @@ munro_label_layers <- function(feats, xr, yr, label_size = 4.2, wrap = 16,
 
 munro_map <- function(tr, summits, stops = NULL, photos = NULL, hard = NULL,
                       features = NULL, zoom = 14, arrows_every = 1, pad = 0.06,
-                      margin = 0.40, type = "opentopo", cachedir = "../_tiles",
+                      margin = 0.48, hard_label = "one", type = "opentopo", cachedir = "../_tiles",
                       title = NULL, subtitle = NULL, base_size = 14, label_size = 4.2,
                       tile_alpha = 0.22) {
   rosm::register_tile_source(
@@ -515,17 +541,13 @@ munro_map <- function(tr, summits, stops = NULL, photos = NULL, hard = NULL,
   arrows <- munro_arrows(tr, every = arrows_every)
 
   # ---- the feature list, with positions
-  feats <- munro_features(tr, summits, hard, features)
+  feats <- munro_features(tr, summits, hard, features, hard_label = hard_label)
 
   p <- ggplot() +
     annotation_map_tile(type = type, zoom = zoom, cachedir = cachedir, progress = "none") +
     annotate("rect", xmin = xr[1], xmax = xr[2], ymin = yr[1], ymax = yr[2],
              fill = "white", alpha = tile_alpha) +
-    # margins: paper over the tiles
-    annotate("rect", xmin = xlim[1], xmax = xr[1], ymin = -Inf, ymax = Inf,
-             fill = munro_cols[["bg"]]) +
-    annotate("rect", xmin = xr[2], xmax = xlim[2], ymin = -Inf, ymax = Inf,
-             fill = munro_cols[["bg"]]) +
+    munro_paper_frame(xr, yr, xlim) +
     annotate("rect", xmin = xr[1], xmax = xr[2], ymin = yr[1], ymax = yr[2],
              fill = NA, colour = munro_cols[["ink"]], linewidth = 0.5) +
     geom_path(data = p_tr, aes(x, y), colour = "white", linewidth = 4, lineend = "round")
@@ -567,7 +589,7 @@ munro_map <- function(tr, summits, stops = NULL, photos = NULL, hard = NULL,
   }
 
   # feature markers, hand-drawn leaders and margin labels
-  p <- p + munro_label_layers(feats, xr, yr, label_size = label_size)
+  p <- p + munro_label_layers(feats, xr, yr, xlim = xlim, label_size = label_size)
 
   p +
     coord_sf(crs = sf::st_crs(3857), xlim = xlim, ylim = yr, expand = FALSE,
@@ -579,14 +601,15 @@ munro_map <- function(tr, summits, stops = NULL, photos = NULL, hard = NULL,
     theme(axis.title = element_blank(), axis.text = element_blank(),
           panel.grid = element_blank(),
           legend.position = "bottom", legend.justification = "left",
-          legend.key.width = unit(18, "pt"))
+          legend.key.width = unit(18, "pt"),
+          plot.margin = margin(8, 36, 8, 36))
 }
 
 # ---- Profile -----------------------------------------------------------------
 # Elevation with gradient strip, heart rate, breaks, summits, hard bits, photos.
 #  callouts: optional tibble(label, dist, dy) with dy in metres above the ground
 munro_profile <- function(tr, segs, stops = NULL, summits = NULL, hard = NULL,
-                          callouts = NULL, photos = NULL, show_hr = TRUE, title = NULL,
+                          callouts = NULL, photos = NULL, show_hr = FALSE, title = NULL,
                           subtitle = NULL, base_size = 14, label_size = 4,
                           hard_labels = TRUE) {
   top <- max(tr$ele_s) * 1.12
@@ -700,14 +723,15 @@ munro_profile <- function(tr, segs, stops = NULL, summits = NULL, hard = NULL,
   p +
     y_scale +
     scale_x_continuous(breaks = seq(0, ceiling(max(tr$dist)), 1),
-                       expand = expansion(mult = c(0.01, 0.01))) +
+                       expand = expansion(mult = c(0.06, 0.06))) +
     coord_cartesian(ylim = c(-strip_h * 1.5, top), clip = "off") +
     labs(x = "Distance (km)", y = "Elevation (m)", title = title, subtitle = subtitle) +
     munro_theme(base_size = base_size) +
     theme(legend.position = "bottom", legend.justification = "left",
           axis.title.y.right = element_text(colour = munro_cols[["hr"]]),
           axis.text.y.right = element_text(colour = munro_cols[["hr"]]),
-          panel.grid.major.x = element_blank())
+          panel.grid.major.x = element_blank(),
+          plot.margin = margin(16, 30, 8, 16))
 }
 
 # ---- Km-by-km strip ----------------------------------------------------------
@@ -720,15 +744,14 @@ munro_strip <- function(tr, title = NULL, subtitle = NULL, base_size = 14, fixed
            `Climb (m)`     = round(gain),
            `Descent (m)`   = round(loss),
            `Minutes`       = round(mins),
-           `Heart rate`    = round(hr),
            `Difficulty`    = round(difficulty * 100)) |>
-    select(km, `Climb (m)`, `Descent (m)`, `Minutes`, `Heart rate`, `Difficulty`) |>
+    select(km, `Climb (m)`, `Descent (m)`, `Minutes`, `Difficulty`) |>
     pivot_longer(-km, names_to = "metric", values_to = "value") |>
     group_by(metric) |>
     mutate(pct = if (n_distinct(value) > 1) rescale(value) else 0.5) |>
     ungroup() |>
     mutate(metric = factor(metric, levels = rev(c("Climb (m)", "Descent (m)", "Minutes",
-                                                  "Heart rate", "Difficulty"))))
+                                                  "Difficulty"))))
 
   p <- ggplot(kms, aes(km, metric, fill = pct)) +
     geom_tile(colour = munro_cols[["bg"]], linewidth = 1.5) +
@@ -738,7 +761,7 @@ munro_strip <- function(tr, title = NULL, subtitle = NULL, base_size = 14, fixed
     scale_colour_manual(values = c(`TRUE` = "white", `FALSE` = munro_cols[["ink"]]), guide = "none") +
     scale_x_continuous(breaks = unique(kms$km), expand = expansion(0.01), position = "top") +
     labs(x = "Kilometre", y = NULL, title = title, subtitle = subtitle,
-         caption = if (caption) "Minutes include breaks. Difficulty averages the walk-percentiles of steepness and heart rate." else NULL) +
+         caption = if (caption) "Minutes include breaks. Difficulty (0 to 100) averages the walk-percentiles of steepness and heart rate." else NULL) +
     munro_theme(base_size = base_size) +
     theme(panel.grid = element_blank(), axis.text.y = element_text(face = "bold", hjust = 1))
   if (fixed) p <- p + coord_fixed(ratio = 1)
@@ -831,7 +854,14 @@ draw_stat <- function(x0, y0, x1, y1, value, label, fill = munro_cols[["card"]],
 # Charts are passed in already built so the post can reuse them.
 munro_poster <- function(title, subtitle, stats, map, profile, strip, file,
                          footer = "emilynordmann.com", bg = munro_cols[["bg"]],
-                         title_size = 19) {
+                         title_size = 19, layout = c("wide", "tall")) {
+  layout <- match.arg(layout)
+  boxes <- if (layout == "wide") {
+    list(map = c(20, 610, 1060, 1080), profile = c(20, 330, 1060, 600), strip = c(20, 40, 1060, 320))
+  } else {
+    # tall route: give the map more height, squeeze the profile and strip
+    list(map = c(20, 540, 1060, 1080), profile = c(20, 290, 1060, 530), strip = c(20, 40, 1060, 270))
+  }
   green <- munro_cols[["wood"]]
   card_y0 <- 1092; card_y1 <- 1200
   cards <- list(
@@ -855,9 +885,9 @@ munro_poster <- function(title, subtitle, stats, map, profile, strip, file,
   }
 
   p <- p +
-    poster_inset(map,     20, 610, 1060, 1080) +
-    poster_inset(profile, 20, 330, 1060, 600) +
-    poster_inset(strip,   20,  40, 1060, 320) +
+    poster_inset(map,     boxes$map[1],     boxes$map[2],     boxes$map[3],     boxes$map[4]) +
+    poster_inset(profile, boxes$profile[1], boxes$profile[2], boxes$profile[3], boxes$profile[4]) +
+    poster_inset(strip,   boxes$strip[1],   boxes$strip[2],   boxes$strip[3],   boxes$strip[4]) +
     annotate("text", x = poster_w - 40, y = 20, label = footer, family = munro_font_body,
              size = 4, colour = munro_cols[["muted"]], hjust = 1)
 

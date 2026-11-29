@@ -22,3 +22,14 @@
 /post/2026-03-09-teaching-only/teaching-only-iwd.html  /post/2026-03-09-teaching-only/  301
 /post/2026-03-18-peru-journal-club/peru-journal.html  /post/2026-03-18-peru-journal-club/  301
 /post/2026-04-20-do-schools-kill-creativity/blog.html  /post/2026-04-20-do-schools-kill-creativity/  301
+
+# Talks page merged into the talks, workshops and training page
+/talks.html  /workshops.html  301
+/talks  /workshops.html  301
+
+# Resources page removed; open materials now live on Zenodo, linked from the front page
+/resources.html  /  301
+/resources  /  301
+
+# CV is now a page rather than a PDF download
+/files/cv.pdf  /cv.html  301

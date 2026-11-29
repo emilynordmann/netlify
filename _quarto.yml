@@ -26,14 +26,12 @@ website:
     left:
       - text: "Blog"
         href: post.qmd
-      - text: "Talks"
-        href: talks.qmd
-      - text: "Resources"
-        href: resources.qmd
+      - text: "Talks, workshops & training offered"
+        href: workshops.qmd
       - text: "Contact"
         href: contact.qmd
       - text: "CV"
-        href: files/cv.pdf
+        href: cv.qmd
 
 resources:
   - garden-of-forking-paths.html
@@ -46,9 +44,10 @@ format:
   html:
     toc: false
     css: styles.css
+    # psyTeachR look: flatly/darkly plus the rainbow stripe in styles.css
     theme:
-      light: cosmo
-      dark: slate
+      light: [flatly, psyteachr-light.scss]
+      dark: [darkly, psyteachr-dark.scss]
 
 execute:
   freeze: auto

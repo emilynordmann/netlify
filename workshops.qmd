@@ -1,0 +1,68 @@
+---
+title: "Talks, workshops and training"
+---
+
+I regularly give talks, keynotes and workshops for universities, networks and conferences.
+The sessions below are ones I have delivered recently and can run again, adapted
+to your audience and the time you have. If what you need is close to one of
+these but not quite it, ask.
+
+I firmly believe that everyone should be offered payment for this type of work, and that you never know someone's circumstances regardless of their title - it was more recent than you might think that I sought these activities out for the financial benefit. However, these days my primary motivation is that I like to travel and I want to see as much of this planet as I can before I leave it, whether that be Southampton or Sydney. So my fee for these events is travel, accommodation and expenses, with said travel and accommodation organised for me, because more than once I have turned up to realise I didn't book anywhere to sleep.
+
+I can also deliver many of these online, although whether I do this for free does depend on who is asking, which isn't perhaps a helpful answer, but it is the truth. 
+
+To book a session or talk through what would suit, email
+<emily.nordmann@glasgow.ac.uk>.
+
+<!-- ---------------------------------------------------------------------
+ADDING A SESSION
+
+Each section is a table with one row per session. Copy an existing row, paste
+it as a new line in the right table and change the four cells. Keep each row on
+a single line, however long it gets, and keep the | characters.
+
+| **Title** | Talk, workshop | What it can cover, in a sentence or two. | [Where and when](https://doi.org/10.5281/zenodo.XXXXXXX) |
+
+Leave the last cell empty if there are no slides to link to. The line under
+each table starting `: {tbl-colwidths=` sets the column widths; leave it alone.
+---------------------------------------------------------------------- -->
+
+## Teaching and learning
+
+| Session | Format | What it can cover | Example slides |
+|---|---|---|---|
+| **Lectures and lecture capture** | Talk, keynote or workshop | What the evidence says about lecture recordings, attendance and attainment, and which students depend on recordings most. Lecture capture as Universal Design for Learning. What lectures are for and how to write a good one. Supporting attendance and engagement inclusively. Writing, reviewing and implementing a recording of teaching policy. | [Edge Hill, July 2026](https://osf.io/cxryb/files/osfstorage/6a6b036dd60372e70022f139) |
+| **Supporting attendance and engagement** | Talk or workshop | What the evidence says about attendance, engagement and attainment, and practical, inclusive ways to support both: monitoring attendance and following up with care, setting expectations and scaffolding study skills, building community and belonging, and designing teaching and assessment so that engaging is the easiest option. | |
+| **Multimedia principles for teaching** | Workshop | Mayer's multimedia principles and cognitive load theory, applied to slides, videos and recorded lectures. Participants critique example materials and identify realistic changes to make to their own. | |
+
+: {tbl-colwidths="[22,14,46,18]"}
+
+## Open research
+
+| Session | Format | What it can cover | Example slides |
+|---|---|---|---|
+| **Open research for education-focused academics** | Workshop or talk | Preprints, open educational resources, open materials, and open data and code. Why they matter for careers on the teaching and scholarship track, licences and where to host work, and the ethics of openness when your participants are your students. | [ISSOTL, October 2026](https://doi.org/10.5281/zenodo.23264511) |
+| **Preprints** | Talk or workshop | What preprints and postprints are, where to post them, what they offer researchers, educators and students, and the common concerns about scooping, journal policies, copyright and citations. | [Mary Immaculate College, March 2024](https://osf.io/cxryb/files/osfstorage/65f30d6a719c061147d4a510) |
+| **Open research and generative AI** | Talk or keynote | What generative AI is doing to research and to researchers: transparency, reproducibility, expertise and borrowed competence. What supervisors, institutions, funders and journals could do about it. | [King's College London, July 2026](https://osf.io/b7es8/files/byjkt) |
+
+: {tbl-colwidths="[22,14,46,18]"}
+
+## Data skills and R
+
+| Session | Format | What it can cover | Example slides |
+|---|---|---|---|
+| **R for beginners** | Hands-on training | Introductory R training for staff or students with no coding experience: getting set up, data wrangling, and data visualisation with ggplot2. Built on the open [psyTeachR](https://psyteachr.github.io/) materials and tailored to your discipline and data. | [APA data visualisation tutorial](https://emilynordmann.github.io/apa-dataviz) |
+| **Teaching reproducibility and data skills** | Talk | Why open science and data skills belong in the curriculum and how to embed them: registered reports as assessments, open and secondary data projects, and teaching R from first year. | [York, February 2024](https://osf.io/cxryb/files/osfstorage/65ca269a9b32ca106997ef47) |
+
+: {tbl-colwidths="[22,14,46,18]"}
+
+## Careers and professional profile
+
+| Session | Format | What it can cover | Example slides |
+|---|---|---|---|
+| **LinkedIn for academics** | Talk or workshop | The evidence on whether social media helps academics, setting up a profile, what to post, and using it sustainably. Based on my open book, [*LinkedIn for Academics*](https://emilynordmann.github.io/linkedin-for-academics/). | [November 2026](https://doi.org/10.5281/zenodo.24113185) |
+| **Education-focused careers** | Talk or keynote | Building a career on the teaching and scholarship track, evidence-informed education in practice, and what institutions need to provide: funding, mentoring, community, clear promotion routes and appropriate workload models. | [Durham, April 2026](https://osf.io/cxryb/files/osfstorage/69e9ca380d160e30a2f4e62d) |
+
+: {tbl-colwidths="[22,14,46,18]"}
+
+

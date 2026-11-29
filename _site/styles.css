@@ -1,3 +1,27 @@
+/* psyTeachR palette, in rainbow stripe order */
+:root {
+  --pink: #983E82;
+  --orange: #E2A458;
+  --yellow: #F5DC70;
+  --green: #59935B;
+  --blue: #467AAC;
+  --purple: #61589C;
+}
+
+/* psyTeachR rainbow stripe across the top of every page: six 3px bands.
+   It sits on the header because the navbar is fixed to the top of the window. */
+#quarto-header::before {
+  content: "";
+  display: block;
+  height: 18px;
+  background: linear-gradient(to bottom,
+    var(--pink) 0 16.67%, var(--orange) 16.67% 33.33%, var(--yellow) 33.33% 50%,
+    var(--green) 50% 66.67%, var(--blue) 66.67% 83.33%, var(--purple) 83.33% 100%);
+}
+
+/* table header rule in psyTeachR purple */
+.table > thead { border-bottom: 2px solid var(--purple); }
+
 /* general spacing */
 main.content { margin-top: 1rem; }
 

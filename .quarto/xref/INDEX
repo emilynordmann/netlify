@@ -172,5 +172,11 @@
   },
   "post/2026-09-13-ben-lui/index.qmd": {
     "index.html": "3e7c96df"
+  },
+  "workshops.qmd": {
+    "workshops.html": "49c5b579"
+  },
+  "cv.qmd": {
+    "cv.html": "94c77d91"
   }
 }
