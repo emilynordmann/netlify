@@ -115,7 +115,7 @@
       <div class="field">
         <label>1st postcode</label>
         <div class="row">
-          <input type="text" id="postcode" placeholder="e.g. EH1 1RE" style="flex:2">
+          <input type="text" id="postcode" placeholder="Your postcode" autocomplete="postal-code" style="flex:2">
           <button class="btn" id="calcBtn" style="flex:1">Routes</button>
         </div>
         <div class="status" id="routeStatus"></div>
@@ -123,7 +123,7 @@
       <div class="field">
         <label>2nd postcode <span class="sub">(optional — for meeting a friend)</span></label>
         <div class="row">
-          <input type="text" id="postcode2" placeholder="e.g. AB10 1XG" style="flex:2">
+          <input type="text" id="postcode2" placeholder="Their postcode" autocomplete="off" style="flex:2">
         </div>
         <div class="status" id="routeStatus2"></div>
       </div>
@@ -239,7 +239,7 @@
       <div class="field">
         <label for="whUser">Import from Walkhighlands <span class="sub">your user id or map address</span></label>
         <div class="row">
-          <input type="text" id="whUser" placeholder="e.g. 237287" style="flex:2" autocomplete="off">
+          <input type="text" id="whUser" placeholder="Your user id" style="flex:2" autocomplete="off">
           <button class="btn-sec" id="whImport" style="flex:1">Import</button>
         </div>
         <div class="note" id="whNote">Find the number after <code>u=</code> in the address of your <a href="https://www.walkhighlands.co.uk/Forum/munros.php" target="_blank" rel="noopener">Walkhighlands Munro map</a>. Your hills climbed must be set to public. Munros and Corbetts are both read; hills are added to the list below, never removed.</div>

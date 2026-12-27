@@ -1,7 +1,7 @@
 // Netlify function: read a Walkhighlands member's public Munro and Corbett maps
 // and return the names of the hills they have ticked as climbed.
 //
-//   GET /.netlify/functions/wh-bagged?u=237287
+//   GET /.netlify/functions/wh-bagged?u=<user id>
 //   -> { user, munros: [...names], corbetts: [...names], counts: {...} }
 //
 // The member's "hills climbed" must be set to public on Walkhighlands.
