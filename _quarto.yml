@@ -32,6 +32,8 @@ website:
         href: contact.qmd
       - text: "CV"
         href: cv.qmd
+      - text: "Hiking"
+        href: hiking.qmd
 
 resources:
   - garden-of-forking-paths.html

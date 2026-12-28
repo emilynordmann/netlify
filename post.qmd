@@ -1,7 +1,15 @@
 ---
 title: "Blog"
 listing:
-  contents: post
+  # Hiking posts are left out here and listed in hiking.qmd instead
+  contents:
+    - post
+    - "!post/2025-08-31-munro-tidy-tuesday/index.qmd"
+    - "!post/2025-09-25-corbetts/index.qmd"
+    - "!post/2026-06-25-gaelic-hill-names/index.qmd"
+    - "!post/2026-07-03-welsh-hill-names/index.qmd"
+    - "!post/2026-07-12-irish-hill-names/index.qmd"
+    - "!post/2026-09-13-ben-lui/index.qmd"
   type: default
   sort: "date desc"
   filter-ui: false

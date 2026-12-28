@@ -1,0 +1,39 @@
+---
+title: "Hiking"
+listing:
+  id: hiking-posts
+  # Hiking posts are listed here and left out of the Blog page.
+  # To add one, add its folder here and the same line starting "!" in post.qmd.
+  contents:
+    - "post/2025-08-31-munro-tidy-tuesday/index.qmd"
+    - "post/2025-09-25-corbetts/index.qmd"
+    - "post/2026-06-25-gaelic-hill-names/index.qmd"
+    - "post/2026-07-03-welsh-hill-names/index.qmd"
+    - "post/2026-07-12-irish-hill-names/index.qmd"
+    - "post/2026-09-13-ben-lui/index.qmd"
+  type: default
+  sort: "date desc"
+  filter-ui: false
+---
+
+## Tools
+
+::: {.grid .hiking-tools}
+::: {.g-col-12 .g-col-md-6}
+<a class="hiking-tool" href="hills/">
+<strong>Hill of the day</strong>
+<span>A Munro, a Corbett, a Fiona and a Donald each day, with a few facts, a map and links to the people who write about them. You can install it as an app.</span>
+</a>
+:::
+::: {.g-col-12 .g-col-md-6}
+<a class="hiking-tool" href="munro-picker.html">
+<strong>Munro picker</strong>
+<span>Find a Munro or Corbett you can drive to, climb and get off before sunset.</span>
+</a>
+:::
+:::
+
+## Posts
+
+::: {#hiking-posts}
+:::
