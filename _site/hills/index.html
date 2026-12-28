@@ -104,6 +104,8 @@ h2{font:700 15px/1.2 var(--display);letter-spacing:.12em;text-transform:uppercas
 .browse .recent button{padding:10px 10px}
 #near button{min-height:40px;padding-block:8px}#share{min-height:44px}
 [hidden]{display:none!important}
+.intro,.def{margin:0}
+.def{font-size:15px;color:var(--muted)} .def b{color:var(--ink)}
 .tabs{display:flex;gap:6px;flex-wrap:wrap}
 .tabs button{flex:1 1 0;min-height:42px;font:700 13px/1.1 var(--display);letter-spacing:.06em;text-transform:uppercase;border:2px solid var(--strong);background:var(--card);color:var(--ink);cursor:pointer;padding:6px 4px}
 .tabs button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
@@ -121,7 +123,9 @@ main{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env
   <span class="brand" id="brand">Hill of the day</span>
   <span class="when" id="when"></span>
 </header>
+<p class="intro">One hill a day from each of Scotland's four hill lists, with a few facts, a map, and links to the people who walk, photograph and write about them.</p>
 <nav class="tabs" id="tabs" aria-label="Choose a hill list"></nav>
+<p class="def" id="def"></p>
 <section class="install" id="install" hidden>
   <button id="install-go" type="button">Install this app</button>
   <p id="install-how" role="status">Puts all four lists on your phone or computer. The hills still open without a signal; the links need one.</p>
@@ -146,6 +150,7 @@ main{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env
       <li>Grid references, and the 226 Munro Tops with their parent Munros: Wikipedia's <a href="https://en.wikipedia.org/wiki/List_of_Munro_mountains">List of Munro mountains</a>, which draws on the <a href="https://www.hill-bagging.co.uk/">Database of British and Irish Hills</a>.</li>
       <li>Corbetts, Fionas and Donalds: names, heights, regions and hill pages from Walkhighlands' own lists; grid references from Wikipedia's <a href="https://en.wikipedia.org/wiki/List_of_Corbett_mountains">List of Corbett mountains</a>, <a href="https://en.wikipedia.org/wiki/List_of_Graham_mountains">List of Graham mountains</a> (Walkhighlands calls the Grahams the Fionas) and <a href="https://en.wikipedia.org/wiki/List_of_Donald_mountains">List of Donald mountains</a>.</li>
       <li>The list of 282 Munros: maintained by the <a href="https://www.smc.org.uk/">Scottish Mountaineering Club</a>.</li>
+      <li>What counts as a Munro, Corbett or Donald: the <a href="https://www.hill-bagging.co.uk/dobih/database-notes/">Database of British and Irish Hills</a>. What counts as a Fiona: <a href="https://fionaoutdoors.co.uk/2025/05/scottish-mountain-lists-defined-munros-munro-tops-corbetts-grahams-fionas-donalds">Fiona Outdoors</a>.</li>
       <li>Photographs: <a href="https://www.geograph.org.uk/">Geograph</a>. Maps: <a href="https://www.openstreetmap.org/">OpenStreetMap</a>.</li>
       <li>Range and area names that the search understands (Cuillin, Mamores, Fannichs and so on): assigned by AI.</li>
       <li>Articles and blogs: chosen by AI from web search results, and credited to their authors beside each link.</li>

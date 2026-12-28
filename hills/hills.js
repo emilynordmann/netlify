@@ -1,5 +1,12 @@
 // What differs between the hill lists
 const META={munros:{one:'Munro',many:'Munros',audio:1,lo:914,seed:282},corbetts:{one:'Corbett',many:'Corbetts',audio:1,lo:762,seed:222},fionas:{one:'Fiona',many:'Fionas',audio:1,lo:610,seed:219},donalds:{one:'Donald',many:'Donalds',audio:0,lo:610,seed:89}};
+// The definition at the top of each list, with the page it comes from
+const DOBIH=['Database of British and Irish Hills','https://www.hill-bagging.co.uk/dobih/database-notes/'];
+const DEF={
+  munros:['A Munro','is a Scottish mountain at least 3,000 ft (914.4 m) high that the Scottish Mountaineering Club counts as separate from its neighbours. Sir Hugh Munro published the first list in 1891.',DOBIH],
+  corbetts:['A Corbett','is a Scottish hill at least 2,500 ft (762 m) but under 3,000 ft (914.4 m) high, with a drop of at least 500 ft (152.4 m) on all sides.',DOBIH],
+  fionas:['A Fiona','is a Scottish hill at least 2,000 ft (609.6 m) but under 2,500 ft (762 m) high, with a drop of at least 150 m between it and any higher ground. Fionas are also known as Grahams, though the Graham list now starts at 600 m.',['Fiona Outdoors','https://fionaoutdoors.co.uk/2025/05/scottish-mountain-lists-defined-munros-munro-tops-corbetts-grahams-fionas-donalds']],
+  donalds:['A Donald','is a hill in the Scottish Lowlands at least 2,000 ft (609.6 m) high. A formula based on distance and drop decides which summits count as separate hills. Some Donalds are also Corbetts or Fionas.',DOBIH]};
 let M,T,ARTS,N,L,LK,perm,KEY,FIND,RANK,TIE,DOTS;
 const $=id=>document.getElementById(id);
 const SQ={NB:[1,9],NC:[2,9],ND:[3,9],NF:[0,8],NG:[1,8],NH:[2,8],NJ:[3,8],NK:[4,8],NL:[0,7],NM:[1,7],NN:[2,7],NO:[3,7],NR:[1,6],NS:[2,6],NT:[3,6],NU:[4,6],NW:[1,5],NX:[2,5],NY:[3,5]};
@@ -150,6 +157,7 @@ function use(k,quiet){
   Object.assign(state,{day:today,random:null,label:''});
   const reg=$('reg');while(reg.options.length>1)reg.remove(1);reg.value='';$('q').value='';
   [...new Set(M.map(m=>m[3]))].sort().forEach(r=>{const o=document.createElement('option');o.value=o.textContent=r;reg.append(o)});
+  const df=DEF[k];if($('def'))$('def').innerHTML=`<b>${df[0]}</b> ${df[1]} Source: <a href="${df[2][1]}" target="_blank" rel="noopener">${df[2][0]}</a>.`;
   $('rand').textContent='Random '+L.one;$('browse-h').textContent=`Browse all ${N} ${L.many}`;$('near-h').textContent='Nearest '+L.many;
   $('lo-t').textContent=`${L.lo} m, the ${L.one} threshold`;$('hi-t').textContent=`${top[1].replace(/ \(.*/,'')} ${top[2].toLocaleString('en-GB')} m`;
   document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
