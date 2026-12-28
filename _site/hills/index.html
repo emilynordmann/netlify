@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hill of the day</title>
 <meta name="description" content="Like a news aggregator, but for Scottish hills. Each day it picks one hill from each of four lists and links to the people who walk, photograph and write about it.">
-<meta name="theme-color" content="#f5f3f6">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://www.emilynordmann.com/hills/">
 <meta property="og:title" content="Hill of the day">
 <meta property="og:description" content="Like a news aggregator, but for Scottish hills. Each day it picks one hill from each of four lists and links to the people who walk, photograph and write about it.">
 <meta property="og:url" content="https://www.emilynordmann.com/hills/">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://www.emilynordmann.com/hills/icons/link-preview.png">
+<meta property="og:image" content="https://www.emilynordmann.com/hills/icons/link-preview-2.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Hill of the day: like a news aggregator, but for Scottish hills. A phone shows three articles about Schiehallion.">
@@ -24,11 +24,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" crossorigin="anonymous">
 <style>
-/* Plan: heather and moss. Pale lilac-grey paper, heather purple accent, moss green
-   for the hills. Light only, by choice. One column, phone first. */
+/* The psyTeachR palette, by Emily's choice: purple for the title and buttons, blue links,
+   pink for the donate button and this hill on the maps, green for the hills. Yellow, orange
+   and green are too pale for text on white, so they are only used for stripes and shapes.
+   Light only. One column, phone first. */
 :root{
-  --paper:#f5f3f6; --card:#ffffff; --ink:#2f3140; --muted:#666a7a; --line:#d9d5e0;
-  --accent:#6a4a8c; --contour:#5d7c3f; --land:#e2e8d6; --sea:#dbe5ee; --strong:#6a4a8c;
+  --paper:#ffffff; --card:#ffffff; --ink:#2f3140; --muted:#666a7a; --line:#dcdce4;
+  --pink:#983e82; --orange:#e2a458; --yellow:#f5dc70; --green:#59935b; --blue:#467aac; --purple:#61589c;
+  --accent:var(--purple); --strong:var(--purple); --contour:var(--green); --link:var(--blue); --land:#e3eee3; --sea:#e1eaf3;
   --display:"Archivo Narrow","Arial Narrow",Arial,sans-serif;
   --body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
   color-scheme:light;
@@ -36,10 +39,10 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.5 var(--body)}
 main{max-width:640px;margin:0 auto;padding:20px 16px 48px;display:flex;flex-direction:column;gap:20px}
-a{color:var(--accent)}
+a{color:var(--link)}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.top{border-bottom:2px solid var(--strong);padding-bottom:10px}
+.top{padding-bottom:18px;background:linear-gradient(90deg,var(--pink) 0 16.66%,var(--orange) 0 33.33%,var(--yellow) 0 50%,var(--green) 0 66.66%,var(--blue) 0 83.33%,var(--purple) 0) bottom/100% 8px no-repeat}
 h1{font:700 clamp(42px,12vw,60px)/1 var(--display);margin:0;color:var(--accent)}
 .when{margin:0;color:var(--muted);font-size:15px}
 .when b{color:var(--ink)}
@@ -50,7 +53,7 @@ h1{font:700 clamp(42px,12vw,60px)/1 var(--display);margin:0;color:var(--accent)}
 .about p,.about ul{margin:0 0 8px}
 .about ul{padding-left:18px}
 .give{margin:4px 0 8px}
-.give a{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font:700 15px/1.2 var(--display);letter-spacing:.03em;padding:9px 14px;border-radius:4px}
+.give a{display:inline-block;background:var(--pink);color:#fff;text-decoration:none;font:700 15px/1.2 var(--display);letter-spacing:.03em;padding:9px 14px;border-radius:4px}
 .share{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
 .share button{font:700 14px/1.2 var(--display);letter-spacing:.04em;padding:8px 12px;border:2px solid var(--strong);background:var(--card);color:var(--ink);cursor:pointer}
 .share span{font-size:14px;color:var(--muted)}
@@ -65,7 +68,7 @@ dl div{background:var(--card);padding:10px 12px}
 dl .wide{grid-column:1/-1}
 dt{font:500 12px/1.2 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 dd{margin:2px 0 0;font-weight:600;font-variant-numeric:tabular-nums}
-dd button{font:inherit;color:var(--accent);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer;text-align:left}
+dd button{font:inherit;color:var(--link);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer;text-align:left}
 .tops ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .tops li{display:flex;justify-content:space-between;gap:12px;padding:8px 2px;border-bottom:1px solid var(--line)}
 .tops li span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--muted);font-size:15px}
@@ -73,23 +76,24 @@ dd button{font:inherit;color:var(--accent);background:none;border:0;padding:0;te
 .links{display:flex;flex-direction:column;gap:8px}
 h2{font:700 15px/1.2 var(--display);letter-spacing:.12em;text-transform:uppercase;margin:0 0 4px}
 .name{font-size:clamp(28px,7.5vw,38px);line-height:1.08;letter-spacing:0;text-transform:none;margin:2px 0 0;text-wrap:balance}
-.src{display:block;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--contour);padding:10px 12px;text-decoration:none;color:var(--ink)}
-.src b{display:block;color:var(--accent);text-decoration:underline}
+.src{display:block;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--pink);padding:10px 12px;text-decoration:none;color:var(--ink)}
+.src b{display:block;color:var(--link);text-decoration:underline}
 .src span{font-size:15px;color:var(--muted)}
-.src.main{border-left-color:var(--accent)}
+.src:nth-of-type(6n+2){border-left-color:var(--orange)} .src:nth-of-type(6n+3){border-left-color:var(--yellow)} .src:nth-of-type(6n+4){border-left-color:var(--green)}
+.src:nth-of-type(6n+5){border-left-color:var(--blue)} .src:nth-of-type(6n){border-left-color:var(--purple)}
 .pick{margin:0 0 4px;color:var(--muted);font-size:14px}
 .map{background:var(--card);border:1px solid var(--line);padding:12px}
 .map svg{display:block;width:100%;max-width:340px;margin:0 auto;height:auto}
 .map .sea{fill:var(--sea)} .map .land{fill:var(--land);stroke:var(--muted);stroke-width:.4}
-.map .hill{fill:var(--contour);opacity:.55} .map .here{fill:var(--accent)}
-.map .ring{fill:none;stroke:var(--accent);stroke-width:1.2}
+.map .hill{fill:var(--contour);opacity:.55} .map .here{fill:var(--pink)}
+.map .ring{fill:none;stroke:var(--pink);stroke-width:1.2}
 .map text{font:500 9px var(--body);fill:var(--muted)}
 .close{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
 .close h3{font:700 13px/1.2 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
 .map #close{max-width:none;background:var(--land)}
-#close .t{fill:var(--contour)} #close .m{fill:var(--accent)} #close .o{fill:none;stroke:var(--muted);stroke-width:1.2}
+#close .t{fill:var(--contour)} #close .m{fill:var(--pink)} #close .o{fill:none;stroke:var(--muted);stroke-width:1.2}
 #close text{font:600 10px var(--body);fill:var(--ink);paint-order:stroke;stroke:var(--land);stroke-width:3px}
-#close .lm{fill:var(--accent)} #close .lo{fill:var(--muted);font-weight:400}
+#close .lm{fill:var(--pink)} #close .lo{fill:var(--muted);font-weight:400}
 #close .bar{stroke:var(--ink);stroke-width:1.5}
 .close p{margin:6px 0 0;font-size:14px;color:var(--muted)}
 .nav{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
@@ -170,7 +174,7 @@ main{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env
 
 <section class="links">
   <h2>Find out more</h2>
-  <a class="src main" id="l-wh"><b>Routes and walk reports on Walkhighlands</b><span>Route descriptions, plus trip reports written by walkers who have climbed it</span></a>
+  <a class="src" id="l-wh"><b>Routes and walk reports on Walkhighlands</b><span>Route descriptions, plus trip reports written by walkers who have climbed it</span></a>
   <a class="src" id="l-audio"><b>Hear the name and what it means</b><span>Walkhighlands audio of a native Gaelic speaker saying and translating the name</span></a>
   <div class="give"><a href="https://www.walkhighlands.co.uk/donate.shtml" target="_blank" rel="noopener">Donate to Walkhighlands</a></div>
   <a class="src" id="l-wiki"><b id="l-wiki-t">Wikipedia</b><span id="l-wiki-s"></span></a>
@@ -190,7 +194,7 @@ main{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env
   <div class="close" id="close-wrap" hidden>
     <h3>Close-up: the summit and its Munro Tops</h3>
     <svg id="close" viewBox="0 0 320 240" role="img" aria-label="Close-up plan of this Munro and its Munro Tops"></svg>
-    <p>North is up. Purple triangle: this Munro. Green triangles: its Munro Tops. Open circles: neighbouring hills on the same list, named where there is room. Positions only, with no paths or terrain, so not for navigation.</p>
+    <p>North is up. Pink triangle: this Munro. Green triangles: its Munro Tops. Open circles: neighbouring hills on the same list, named where there is room. Positions only, with no paths or terrain, so not for navigation.</p>
   </div>
 </section>
 
