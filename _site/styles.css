@@ -58,7 +58,8 @@ h1, .h1 { font-size: 2.2rem; }
 h2, .h2 { font-size: 1.8rem; }
 h3, .h3 { font-size: 1.5rem; }
 
-/* links to the two hiking tools on the Hiking page */
+/* link to Hill of the day on the Hiking page */
+.hiking-tools { margin-bottom: 2.5rem; }
 .hiking-tools p { height: 100%; margin: 0; }
 .hiking-tool {
   display: block;

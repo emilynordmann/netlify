@@ -16,21 +16,11 @@ listing:
   filter-ui: false
 ---
 
-## Tools
-
-::: {.grid .hiking-tools}
-::: {.g-col-12 .g-col-md-6}
+::: {.hiking-tools}
 <a class="hiking-tool" href="hills/">
 <strong>Hill of the day</strong>
 <span>A Munro, a Corbett, a Fiona and a Donald each day, with a few facts, a map and links to the people who write about them. You can install it as an app.</span>
 </a>
-:::
-::: {.g-col-12 .g-col-md-6}
-<a class="hiking-tool" href="munro-picker.html">
-<strong>Munro picker</strong>
-<span>Find a Munro or Corbett you can drive to, climb and get off before sunset.</span>
-</a>
-:::
 :::
 
 ## Posts
