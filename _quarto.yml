@@ -36,6 +36,7 @@ website:
 resources:
   - garden-of-forking-paths.html
   - munro-picker.html
+  - "hills/**"
   - _redirects
   - "images/**"
   - "files/**"

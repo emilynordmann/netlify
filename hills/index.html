@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hill of the day</title>
+<meta name="description" content="One of Scotland's hills each day: a Munro, a Corbett, a Fiona and a Donald, with links to the people who write about them. Installs on a phone or computer.">
+<meta name="theme-color" content="#f5f3f6">
+<link rel="canonical" href="https://www.emilynordmann.com/hills/">
+<meta property="og:title" content="Hill of the day">
+<meta property="og:description" content="One of Scotland's hills each day: a Munro, a Corbett, a Fiona and a Donald, with links to the people who write about them. Installs on a phone or computer.">
+<meta property="og:url" content="https://www.emilynordmann.com/hills/">
+<meta property="og:image" content="https://www.emilynordmann.com/hills/icons/icon-512.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Hill of the day">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" crossorigin="anonymous">
+<style>
+/* Plan: heather and moss. Pale lilac-grey paper, heather purple accent, moss green
+   for the hills. Light only, by choice. One column, phone first. */
+:root{
+  --paper:#f5f3f6; --card:#ffffff; --ink:#2f3140; --muted:#666a7a; --line:#d9d5e0;
+  --accent:#6a4a8c; --contour:#5d7c3f; --land:#e2e8d6; --sea:#dbe5ee; --strong:#6a4a8c;
+  --display:"Archivo Narrow","Arial Narrow",Arial,sans-serif;
+  --body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.5 var(--body)}
+main{max-width:640px;margin:0 auto;padding:20px 16px 48px;display:flex;flex-direction:column;gap:20px}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--strong);padding-bottom:8px}
+.brand{font:700 15px/1 var(--display);letter-spacing:.12em;text-transform:uppercase}
+.when{color:var(--muted);font-size:15px}
+h1{font:700 clamp(34px,9vw,52px)/1.02 var(--display);margin:6px 0 0;text-wrap:balance}
+.about{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);font-size:15px}
+.about summary{cursor:pointer;padding:10px 12px;font:700 15px/1.2 var(--display);letter-spacing:.12em;text-transform:uppercase}
+.about div{padding:0 12px 4px}
+.about h3{font:700 13px/1.2 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:10px 0 4px}
+.about p,.about ul{margin:0 0 8px}
+.about ul{padding-left:18px}
+.give{display:flex;flex-direction:column;gap:8px;align-items:flex-start;font-size:15px}
+.give p{margin:0;color:var(--muted)}
+.give a{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font:700 15px/1.2 var(--display);letter-spacing:.03em;padding:9px 14px;border-radius:4px}
+.share{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.share button{font:700 14px/1.2 var(--display);letter-spacing:.04em;padding:8px 12px;border:2px solid var(--strong);background:var(--card);color:var(--ink);cursor:pointer}
+.share span{font-size:14px;color:var(--muted)}
+.share input{flex:1 1 100%;font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.peak svg{display:block;width:100%;height:auto}
+.peak .rock{fill:var(--line)} .peak .up{fill:var(--contour)}
+.peak .lvl{stroke:var(--ink);stroke-width:1;stroke-dasharray:3 3}
+.peak text{font:600 11px var(--body);fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:3px}
+.peak .sm{font-weight:400;fill:var(--muted);font-size:10px}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin:0}
+dl div{background:var(--card);padding:10px 12px}
+dl .wide{grid-column:1/-1}
+dt{font:500 12px/1.2 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+dd{margin:2px 0 0;font-weight:600;font-variant-numeric:tabular-nums}
+dd button{font:inherit;color:var(--accent);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer;text-align:left}
+.tops ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.tops li{display:flex;justify-content:space-between;gap:12px;padding:8px 2px;border-bottom:1px solid var(--line)}
+.tops li span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--muted);font-size:15px}
+.tops p{margin:0 0 6px;color:var(--muted);font-size:15px}
+.links{display:flex;flex-direction:column;gap:8px}
+h2{font:700 15px/1.2 var(--display);letter-spacing:.12em;text-transform:uppercase;margin:0 0 4px}
+.src{display:block;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--contour);padding:10px 12px;text-decoration:none;color:var(--ink)}
+.src b{display:block;color:var(--accent);text-decoration:underline}
+.src span{font-size:15px;color:var(--muted)}
+.src.main{border-left-color:var(--accent)}
+.pick{margin:0 0 4px;color:var(--muted);font-size:14px}
+.map{background:var(--card);border:1px solid var(--line);padding:12px}
+.map svg{display:block;width:100%;max-width:340px;margin:0 auto;height:auto}
+.map .sea{fill:var(--sea)} .map .land{fill:var(--land);stroke:var(--muted);stroke-width:.4}
+.map .hill{fill:var(--contour);opacity:.55} .map .here{fill:var(--accent)}
+.map .ring{fill:none;stroke:var(--accent);stroke-width:1.2}
+.map text{font:500 9px var(--body);fill:var(--muted)}
+.close{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+.close h3{font:700 13px/1.2 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+.map #close{max-width:none;background:var(--land)}
+#close .t{fill:var(--contour)} #close .m{fill:var(--accent)} #close .o{fill:none;stroke:var(--muted);stroke-width:1.2}
+#close text{font:600 10px var(--body);fill:var(--ink);paint-order:stroke;stroke:var(--land);stroke-width:3px}
+#close .lm{fill:var(--accent)} #close .lo{fill:var(--muted);font-weight:400}
+#close .bar{stroke:var(--ink);stroke-width:1.5}
+.close p{margin:6px 0 0;font-size:14px;color:var(--muted)}
+.nav{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.nav button{font:700 15px/1.2 var(--display);letter-spacing:.04em;padding:12px 6px;border:2px solid var(--strong);background:var(--card);color:var(--ink);cursor:pointer}
+.nav button:disabled{opacity:.35;cursor:default}
+.nav #rand{background:var(--strong);border-color:var(--strong);color:var(--paper)}
+.recent{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.recent li{border-bottom:1px solid var(--line)}
+.recent button{display:flex;justify-content:space-between;gap:12px;width:100%;padding:10px 2px;background:none;border:0;font:inherit;color:var(--ink);cursor:pointer;text-align:left}
+.recent span:last-child{color:var(--muted);font-size:15px;white-space:nowrap}
+.browse .ctl{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+.browse label{display:flex;flex-direction:column;gap:2px;font:500 12px/1.2 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.browse label.wide{grid-column:1/-1}
+.browse input,.browse select{font:400 16px/1.3 var(--body);letter-spacing:0;text-transform:none;padding:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);width:100%;min-width:0}
+.browse #count{margin:0 0 6px;font-size:14px;color:var(--muted)}
+.browse .recent{max-height:360px;overflow-y:auto;background:var(--card);border:1px solid var(--line)}
+.browse .recent button{padding:10px 10px}
+#near button{min-height:40px;padding-block:8px}#share{min-height:44px}
+[hidden]{display:none!important}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs button{flex:1 1 0;min-height:42px;font:700 13px/1.1 var(--display);letter-spacing:.06em;text-transform:uppercase;border:2px solid var(--strong);background:var(--card);color:var(--ink);cursor:pointer;padding:6px 4px}
+.tabs button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.install{display:flex;flex-direction:column;gap:8px;align-items:flex-start;font-size:15px}
+.install p{margin:0;color:var(--muted)}
+.install button{min-height:44px;font:700 15px/1.2 var(--display);letter-spacing:.03em;padding:9px 14px;border:2px solid var(--strong);border-radius:4px;background:var(--card);color:var(--ink);cursor:pointer}
+#send{min-height:44px}
+main{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));padding-bottom:max(48px,env(safe-area-inset-bottom))}
+</style>
+</head>
+<body>
+<main>
+
+<header class="top">
+  <span class="brand" id="brand">Hill of the day</span>
+  <span class="when" id="when"></span>
+</header>
+<nav class="tabs" id="tabs" aria-label="Choose a hill list"></nav>
+<section class="install" id="install" hidden>
+  <button id="install-go" type="button">Install this app</button>
+  <p id="install-how" role="status">Puts all four lists on your phone or computer. The hills still open without a signal; the links need one.</p>
+</section>
+<details class="about">
+  <summary>About this site</summary>
+  <div>
+    <h3>About me</h3>
+    <p>My name is Emily Nordmann. I am a Professor of Evidence-Informed Education at the University of Glasgow, and I spend as much of my free time as I can hiking the hills and mountains of Scotland. I also very much like data and dicking about with AI.</p>
+    <p>I believe in being very transparent about my AI use, and in not ripping off the hard work of other people and claiming it as my own, which is why everything on this page links to something else.</p>
+    <h3>What it is</h3>
+    <p>A personal, non-commercial page that shows one hill each day from each of Scotland's hill lists: a Munro, a Corbett, a Fiona and a Donald. Each list runs in a fixed order, so every hill on it comes round once per cycle. It was put together with AI (Claude) and gives a few basic facts, then links out to the people who did the real work.</p>
+    <h3>What it is not</h3>
+    <ul>
+      <li>Not a route guide, and not safety or weather advice.</li>
+      <li>Not checked by a mountaineer or a Gaelic speaker, and it may contain errors. Check anything that matters against the linked sources.</li>
+      <li>Not connected to, or endorsed by, Walkhighlands or any other site it links to.</li>
+    </ul>
+    <h3>Sources</h3>
+    <ul>
+      <li>Names, heights, regions, hill pages and audio: <a href="https://www.walkhighlands.co.uk/munros/">Walkhighlands</a>. Rank by height is worked out from those heights, so hills of equal height share a rank.</li>
+      <li>Grid references, and the 226 Munro Tops with their parent Munros: Wikipedia's <a href="https://en.wikipedia.org/wiki/List_of_Munro_mountains">List of Munro mountains</a>, which draws on the <a href="https://www.hill-bagging.co.uk/">Database of British and Irish Hills</a>.</li>
+      <li>Corbetts, Fionas and Donalds: names, heights, regions and hill pages from Walkhighlands' own lists; grid references from Wikipedia's <a href="https://en.wikipedia.org/wiki/List_of_Corbett_mountains">List of Corbett mountains</a>, <a href="https://en.wikipedia.org/wiki/List_of_Graham_mountains">List of Graham mountains</a> (Walkhighlands calls the Grahams the Fionas) and <a href="https://en.wikipedia.org/wiki/List_of_Donald_mountains">List of Donald mountains</a>.</li>
+      <li>The list of 282 Munros: maintained by the <a href="https://www.smc.org.uk/">Scottish Mountaineering Club</a>.</li>
+      <li>Photographs: <a href="https://www.geograph.org.uk/">Geograph</a>. Maps: <a href="https://www.openstreetmap.org/">OpenStreetMap</a>.</li>
+      <li>Range and area names that the search understands (Cuillin, Mamores, Fannichs and so on): assigned by AI.</li>
+      <li>Articles and blogs: chosen by AI from web search results, and credited to their authors beside each link.</li>
+    </ul>
+  </div>
+</details>
+<div class="give">
+  <p>This page relies heavily on Walkhighlands, a not-for-profit that depends on donations from its users.</p>
+  <a href="https://www.walkhighlands.co.uk/donate.shtml" target="_blank" rel="noopener">Donate to Walkhighlands</a>
+</div>
+<section>
+  <h1 id="name"></h1>
+  <div class="share">
+    <button id="share" type="button">Copy a link to this page</button>
+    <button id="send" type="button" hidden>Share</button>
+    <span id="shared" role="status"></span>
+    <input id="sharetext" type="text" readonly hidden aria-label="Link to this page">
+  </div>
+</section>
+
+<section>
+  <div class="peak"><svg viewBox="0 0 320 84" role="img" aria-label="Height shown on a mountain profile running from the lowest to the highest hill on this list">
+    <defs><clipPath id="fill"><rect id="fillr" x="0" width="320" y="0" height="84"/></clipPath></defs>
+    <path class="rock" id="rock" d="M0,72 L34,58 L52,63 L88,40 L104,47 L140,24 L152,30 L182,10 L204,28 L220,23 L252,50 L270,44 L320,72 Z"/>
+    <path class="up" clip-path="url(#fill)" d="M0,72 L34,58 L52,63 L88,40 L104,47 L140,24 L152,30 L182,10 L204,28 L220,23 L252,50 L270,44 L320,72 Z"/>
+    <line class="lvl" id="lvl" x1="0" x2="320"/>
+    <text id="lvlt" x="2"></text>
+    <text class="sm" id="hi-t" x="318" y="9" text-anchor="end">Ben Nevis 1,345 m</text>
+    <text class="sm" id="lo-t" x="2" y="82">914 m, the Munro threshold</text>
+  </svg></div>
+</section>
+<dl>
+  <div><dt>Height</dt><dd id="height"></dd></div>
+  <div><dt>Rank by height</dt><dd id="rank"></dd></div>
+  <div><dt>Region</dt><dd id="region"></dd></div>
+  <div><dt>OS grid reference</dt><dd id="grid"></dd></div>
+  <div class="wide"><dt id="near-h">Nearest Munros</dt><dd id="near"></dd></div>
+</dl>
+
+<section class="tops" id="tops-sec">
+  <h2>Munro Tops on this hill</h2>
+  <p id="topsnote"></p>
+  <ul id="tops"></ul>
+</section>
+
+<section class="links">
+  <h2>Read, hear and see more</h2>
+  <a class="src main" id="l-wh"><b>Routes and walk reports on Walkhighlands</b><span>Route descriptions, plus trip reports written by walkers who have climbed it</span></a>
+  <a class="src" id="l-audio"><b>Hear the name and what it means</b><span>Walkhighlands audio of a native Gaelic speaker saying and translating the name</span></a>
+  <a class="src" id="l-wiki"><b id="l-wiki-t">Wikipedia</b><span id="l-wiki-s"></span></a>
+  <a class="src" id="l-geo"><b>Photographs on Geograph</b><span>Credited, openly licensed photos of this grid square</span></a>
+  <a class="src" id="l-osm"><b>Summit on OpenStreetMap</b><span>Detailed map of the surrounding ground</span></a>
+</section>
+
+<section class="links" id="arts-sec" hidden>
+  <h2>Articles and blogs</h2>
+  <p class="pick">Picked by AI from web searches for this hill and its usual round. Links were checked by AI in December 2026, but pages can move or change.</p>
+  <div id="arts" class="links"></div>
+</section>
+
+<section class="map">
+  <h2>Where it is</h2>
+  <svg id="map" viewBox="0 0 365 460" role="img" aria-label="Outline map of Scotland showing this hill"></svg>
+  <div class="close" id="close-wrap" hidden>
+    <h3>Close-up: the summit and its Munro Tops</h3>
+    <svg id="close" viewBox="0 0 320 240" role="img" aria-label="Close-up plan of this Munro and its Munro Tops"></svg>
+    <p>North is up. Purple triangle: this Munro. Green triangles: its Munro Tops. Open circles: neighbouring hills on the same list, named where there is room. Positions only, with no paths or terrain, so not for navigation.</p>
+  </div>
+</section>
+
+<nav class="nav" aria-label="Choose a day">
+  <button id="prev" type="button">← Previous day</button>
+  <button id="next" type="button">Next day →</button>
+  <button id="rand" type="button">Random Munro</button>
+</nav>
+<section>
+  <h2>Previous days</h2>
+  <ul class="recent" id="recent"></ul>
+</section>
+
+<section class="browse">
+  <h2 id="browse-h">Browse all 282 Munros</h2>
+  <div class="ctl">
+    <label class="wide" for="q">Search by name<input id="q" type="search" autocomplete="off" placeholder="e.g. Schiehallion, Cuillin, Mamores"></label>
+    <label for="reg">Region<select id="reg"><option value="">All regions</option></select></label>
+    <label for="sort">Order<select id="sort"><option value="az">A to Z</option><option value="hi">Highest first</option></select></label>
+  </div>
+  <p id="count" role="status"></p>
+  <ul class="recent" id="all"></ul>
+</section>
+
+</main>
+
+<script src="hills-data.js"></script>
+<script src="hills.js"></script>
+<script src="install.js"></script>
+</body>
+</html>

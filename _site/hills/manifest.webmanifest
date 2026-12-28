@@ -1,0 +1,17 @@
+{
+  "id": "/hills/",
+  "name": "Hill of the day",
+  "short_name": "Hill of the day",
+  "description": "A Munro, a Corbett, a Fiona and a Donald each day, with links to the people who write about them.",
+  "lang": "en-GB",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f3f6",
+  "theme_color": "#f5f3f6",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
