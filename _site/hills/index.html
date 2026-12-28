@@ -111,7 +111,7 @@ h2{font:700 15px/1.2 var(--display);letter-spacing:.12em;text-transform:uppercas
 .tabs button{flex:1 1 0;min-height:42px;font:700 13px/1.1 var(--display);letter-spacing:.06em;text-transform:uppercase;border:2px solid var(--strong);background:var(--card);color:var(--ink);cursor:pointer;padding:6px 4px}
 .tabs button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
 .install{display:flex;flex-direction:column;gap:8px;align-items:flex-start;font-size:15px}
-.install p{margin:0;color:var(--muted)}
+.install p{margin:0;color:var(--muted)} .install p:empty{display:none}
 .install button{min-height:44px;font:700 15px/1.2 var(--display);letter-spacing:.03em;padding:9px 14px;border:2px solid var(--strong);border-radius:4px;background:var(--card);color:var(--ink);cursor:pointer}
 main{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));padding-bottom:max(48px,env(safe-area-inset-bottom))}
 </style>
@@ -123,6 +123,10 @@ main{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env
   <h1>Hill of the day</h1>
 </header>
 <p class="intro">Like a news aggregator, but for Scotland's hills. Each day it picks one hill from each of four lists and links to the people who walk, photograph and write about it.</p>
+<section class="install" id="install" hidden>
+  <button id="install-go" type="button">Install this app</button>
+  <p id="install-how" role="status"></p>
+</section>
 <nav class="tabs" id="tabs" aria-label="Choose a hill list"></nav>
 <p class="def" id="def"></p>
 <section>
@@ -154,10 +158,6 @@ main{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env
   <div class="wide"><dt id="near-h">Nearest Munros</dt><dd id="near"></dd></div>
 </dl>
 
-<section class="install" id="install" hidden>
-  <button id="install-go" type="button">Install this app</button>
-  <p id="install-how" role="status">Puts all four lists on your phone or computer. The hills still open without a signal; the links need one.</p>
-</section>
 <section class="tops" id="tops-sec">
   <h2>Munro Tops on this hill</h2>
   <p id="topsnote"></p>

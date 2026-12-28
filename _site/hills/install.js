@@ -8,12 +8,6 @@
 
   box.hidden = installed;
 
-  // iPhone and iPad have no install button for web pages, so give the steps straight away
-  if (apple) {
-    go.hidden = true;
-    how.textContent = 'To install this on your iPhone or iPad, open the Share menu, choose Add to Home Screen, then tap Add. If you cannot see that option, open this page in Safari first. The hills still open without a signal; the links need one.';
-  }
-
   // Chrome, Edge and most Android browsers hand over their own install prompt
   addEventListener('beforeinstallprompt', e => { e.preventDefault(); ask = e; });
 
@@ -26,7 +20,10 @@
       if (outcome === 'accepted') how.textContent = 'Installing. Look for "Hill of the day" with your other apps.';
       return;
     }
-    how.textContent = /Android/.test(ua)
+    // iPhone and iPad have no install prompt for web pages, so the button gives the steps
+    how.textContent = apple
+      ? 'Open the Share menu, choose Add to Home Screen, then tap Add. If you cannot see that option, open this page in Safari first.'
+      : /Android/.test(ua)
       ? 'Open your browser\'s menu and choose Install app or Add to Home screen. If it is already installed, open it from your home screen.'
       : /Macintosh/.test(ua) && /Safari/.test(ua) && !/Chrom|Firefox/.test(ua)
         ? 'In Safari, open the File menu and choose Add to Dock.'
