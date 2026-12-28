@@ -4,13 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hill of the day</title>
-<meta name="description" content="Like a news aggregator, but for Scotland's hills. Each day it picks one hill from each of four lists and links to the people who walk, photograph and write about it.">
+<meta name="description" content="Like a news aggregator, but for Scottish hills. Each day it picks one hill from each of four lists and links to the people who walk, photograph and write about it.">
 <meta name="theme-color" content="#f5f3f6">
 <link rel="canonical" href="https://www.emilynordmann.com/hills/">
 <meta property="og:title" content="Hill of the day">
-<meta property="og:description" content="Like a news aggregator, but for Scotland's hills. Each day it picks one hill from each of four lists and links to the people who walk, photograph and write about it.">
+<meta property="og:description" content="Like a news aggregator, but for Scottish hills. Each day it picks one hill from each of four lists and links to the people who walk, photograph and write about it.">
 <meta property="og:url" content="https://www.emilynordmann.com/hills/">
-<meta property="og:image" content="https://www.emilynordmann.com/hills/icons/icon-512.png">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.emilynordmann.com/hills/icons/link-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hill of the day: like a news aggregator, but for Scottish hills. A phone shows three articles about Schiehallion.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -44,8 +49,7 @@ h1{font:700 clamp(42px,12vw,60px)/1 var(--display);margin:0;color:var(--accent)}
 .about h3{font:700 13px/1.2 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:10px 0 4px}
 .about p,.about ul{margin:0 0 8px}
 .about ul{padding-left:18px}
-.give{margin-bottom:8px;display:flex;flex-direction:column;gap:8px;align-items:flex-start;font-size:15px}
-.give p{margin:0;color:var(--muted)}
+.give{margin:4px 0 8px}
 .give a{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font:700 15px/1.2 var(--display);letter-spacing:.03em;padding:9px 14px;border-radius:4px}
 .share{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
 .share button{font:700 14px/1.2 var(--display);letter-spacing:.04em;padding:8px 12px;border:2px solid var(--strong);background:var(--card);color:var(--ink);cursor:pointer}
@@ -122,7 +126,7 @@ main{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env
 <header class="top">
   <h1>Hill of the day</h1>
 </header>
-<p class="intro">Like a news aggregator, but for Scotland's hills. Each day it picks one hill from each of four lists and links to the people who walk, photograph and write about it.</p>
+<p class="intro">Like a news aggregator, but for Scottish hills. Each day it picks one hill from each of four lists and links to the people who walk, photograph and write about it.</p>
 <section class="install" id="install" hidden>
   <button id="install-go" type="button">Install this app</button>
   <p id="install-how" role="status"></p>
@@ -166,12 +170,9 @@ main{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env
 
 <section class="links">
   <h2>Find out more</h2>
-  <div class="give">
-    <p>This page relies heavily on Walkhighlands, a not-for-profit that depends on donations from its users.</p>
-    <a href="https://www.walkhighlands.co.uk/donate.shtml" target="_blank" rel="noopener">Donate to Walkhighlands</a>
-  </div>
   <a class="src main" id="l-wh"><b>Routes and walk reports on Walkhighlands</b><span>Route descriptions, plus trip reports written by walkers who have climbed it</span></a>
   <a class="src" id="l-audio"><b>Hear the name and what it means</b><span>Walkhighlands audio of a native Gaelic speaker saying and translating the name</span></a>
+  <div class="give"><a href="https://www.walkhighlands.co.uk/donate.shtml" target="_blank" rel="noopener">Donate to Walkhighlands</a></div>
   <a class="src" id="l-wiki"><b id="l-wiki-t">Wikipedia</b><span id="l-wiki-s"></span></a>
   <a class="src" id="l-geo"><b>Photographs on Geograph</b><span>Credited, openly licensed photos of this grid square</span></a>
   <a class="src" id="l-osm"><b>Summit on OpenStreetMap</b><span>Detailed map of the surrounding ground</span></a>
