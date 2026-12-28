@@ -1,5 +1,6 @@
 ---
 title: "The Aplotalypse: 7 Wonders Duel"
+description: "Third post in the series on the spreadsheet of every board game Emily and her wife Kathleen have played since 2020, after Patchwork and Carcassonne."
 author: Emily Nordmann
 date: '2026-09-11'
 draft: true

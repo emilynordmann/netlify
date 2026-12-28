@@ -1,5 +1,6 @@
 ---
 title: "The Aplotalypse: Carcassonne"
+description: "Second in the series of posts working through the spreadsheet of every board game Emily and her wife Kathleen have played since 2020."
 author: Emily Nordmann
 date: '2026-09-11'
 draft: true

@@ -1,5 +1,6 @@
 ---
 title: "Teaching-focused professors and the gender gap at the top"
+description: "Women now make up around a third of professors in UK higher education (HESA, 2025). That figure has been rising steadily and we can celebrate moving in the right direction if not yet being at the destination."
 author: "Professor Emily Nordmann"
 date: 2026-03-09
 format:

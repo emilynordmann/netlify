@@ -71,3 +71,6 @@ h3, .h3 { font-size: 1.5rem; }
 }
 .hiking-tool:hover, .hiking-tool:focus-visible { border-color: var(--green); color: inherit; }
 .hiking-tool strong { display: block; font-size: 1.25rem; text-decoration: underline; }
+
+/* a post's description: is for the Blog and Hiking previews, so it is not repeated in the post */
+#title-block-header .description { display: none; }

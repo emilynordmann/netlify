@@ -1,5 +1,6 @@
 ---
 title: "Ben Lui and Beinn a' Chlèibh"
+description: "These have been on our radar for a while but they involve a feet-wet river crossing, which had been putting us off but we finally took the literal plunge."
 subtitle: "Munros #66 and #67, with a wet-feet river crossing"
 author: Emily Nordmann
 date: '2026-09-13'

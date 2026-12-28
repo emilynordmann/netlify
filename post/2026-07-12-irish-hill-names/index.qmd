@@ -1,5 +1,6 @@
 ---
 title: "Éire vs Alba vs Cymru"
+description: "After the Welsh post I got an email from a reader in Ireland who volunteers with MountainViews and who has recently completed the Vandeleur-Lynams, the Irish list of 600 m hills, at the age of 74, which I am choosing to take as both an inspiration and a deadline."
 author: Emily Nordmann
 date: '2026-07-12'
 slug: irish-hill-names

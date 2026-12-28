@@ -1,5 +1,6 @@
 ---
 title: "What's in a name? The Gaelic of the Munros"
+description: "A while back I fell down a rabbit hole combining the Database of British and Irish Hills with route information scraped from walkhighlands."
 author: Emily Nordmann
 date: '2026-06-25'
 slug: gaelic-hill-names

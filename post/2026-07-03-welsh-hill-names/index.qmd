@@ -1,5 +1,6 @@
 ---
 title: "Celtic connections"
+description: "I was supposed to spend my holiday in Sutherland bagging Corbetts but the Scottish weather forecast (and in particular the wind), is so bad that I cancelled and I am going to Wales to walk in the Eryri National Park, which also means I have a new excuse for mountain graphs."
 author: Emily Nordmann
 date: '2026-07-03'
 slug: welsh-hill-names

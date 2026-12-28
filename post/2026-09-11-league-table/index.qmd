@@ -1,5 +1,6 @@
 ---
 title: "The Aplotalypse: the league table"
+description: "The last three posts took the spreadsheet of every board game Emily and her wife Kathleen have played since 2020 one game at a time: Patchwork, Carcassonne and 7 Wonders Duel."
 author: Emily Nordmann
 date: '2026-09-11'
 draft: true

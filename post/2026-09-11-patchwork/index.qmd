@@ -1,5 +1,6 @@
 ---
 title: "The Aplotalypse: Patchwork"
+description: "In 2020, in the first lockdown, Emily Nordmann and her wife Kathleen started keeping a spreadsheet of every board game they played."
 author: Emily Nordmann
 date: '2026-09-11'
 draft: true
