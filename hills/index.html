@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hill of the day</title>
-<meta name="description" content="One of Scotland's hills each day: a Munro, a Corbett, a Fiona and a Donald, with links to the people who write about them. Installs on a phone or computer.">
+<meta name="description" content="Like a news aggregator, but for Scotland's hills. Each day it picks one hill from each of four lists and links to the people who walk, photograph and write about it.">
 <meta name="theme-color" content="#f5f3f6">
 <link rel="canonical" href="https://www.emilynordmann.com/hills/">
 <meta property="og:title" content="Hill of the day">
-<meta property="og:description" content="One of Scotland's hills each day: a Munro, a Corbett, a Fiona and a Donald, with links to the people who write about them. Installs on a phone or computer.">
+<meta property="og:description" content="Like a news aggregator, but for Scotland's hills. Each day it picks one hill from each of four lists and links to the people who walk, photograph and write about it.">
 <meta property="og:url" content="https://www.emilynordmann.com/hills/">
 <meta property="og:image" content="https://www.emilynordmann.com/hills/icons/icon-512.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -34,17 +34,17 @@ main{max-width:640px;margin:0 auto;padding:20px 16px 48px;display:flex;flex-dire
 a{color:var(--accent)}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--strong);padding-bottom:8px}
-.brand{font:700 15px/1 var(--display);letter-spacing:.12em;text-transform:uppercase}
-.when{color:var(--muted);font-size:15px}
-h1{font:700 clamp(34px,9vw,52px)/1.02 var(--display);margin:6px 0 0;text-wrap:balance}
+.top{border-bottom:2px solid var(--strong);padding-bottom:10px}
+h1{font:700 clamp(42px,12vw,60px)/1 var(--display);margin:0;color:var(--accent)}
+.when{margin:0;color:var(--muted);font-size:15px}
+.when b{color:var(--ink)}
 .about{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);font-size:15px}
 .about summary{cursor:pointer;padding:10px 12px;font:700 15px/1.2 var(--display);letter-spacing:.12em;text-transform:uppercase}
 .about div{padding:0 12px 4px}
 .about h3{font:700 13px/1.2 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:10px 0 4px}
 .about p,.about ul{margin:0 0 8px}
 .about ul{padding-left:18px}
-.give{display:flex;flex-direction:column;gap:8px;align-items:flex-start;font-size:15px}
+.give{margin-bottom:8px;display:flex;flex-direction:column;gap:8px;align-items:flex-start;font-size:15px}
 .give p{margin:0;color:var(--muted)}
 .give a{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font:700 15px/1.2 var(--display);letter-spacing:.03em;padding:9px 14px;border-radius:4px}
 .share{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
@@ -68,6 +68,7 @@ dd button{font:inherit;color:var(--accent);background:none;border:0;padding:0;te
 .tops p{margin:0 0 6px;color:var(--muted);font-size:15px}
 .links{display:flex;flex-direction:column;gap:8px}
 h2{font:700 15px/1.2 var(--display);letter-spacing:.12em;text-transform:uppercase;margin:0 0 4px}
+.name{font-size:clamp(28px,7.5vw,38px);line-height:1.08;letter-spacing:0;text-transform:none;margin:2px 0 0;text-wrap:balance}
 .src{display:block;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--contour);padding:10px 12px;text-decoration:none;color:var(--ink)}
 .src b{display:block;color:var(--accent);text-decoration:underline}
 .src span{font-size:15px;color:var(--muted)}
@@ -112,7 +113,6 @@ h2{font:700 15px/1.2 var(--display);letter-spacing:.12em;text-transform:uppercas
 .install{display:flex;flex-direction:column;gap:8px;align-items:flex-start;font-size:15px}
 .install p{margin:0;color:var(--muted)}
 .install button{min-height:44px;font:700 15px/1.2 var(--display);letter-spacing:.03em;padding:9px 14px;border:2px solid var(--strong);border-radius:4px;background:var(--card);color:var(--ink);cursor:pointer}
-#send{min-height:44px}
 main{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));padding-bottom:max(48px,env(safe-area-inset-bottom))}
 </style>
 </head>
@@ -120,52 +120,16 @@ main{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env
 <main>
 
 <header class="top">
-  <span class="brand" id="brand">Hill of the day</span>
-  <span class="when" id="when"></span>
+  <h1>Hill of the day</h1>
 </header>
-<p class="intro">One hill a day from each of Scotland's four hill lists, with a few facts, a map, and links to the people who walk, photograph and write about them.</p>
+<p class="intro">Like a news aggregator, but for Scotland's hills. Each day it picks one hill from each of four lists and links to the people who walk, photograph and write about it.</p>
 <nav class="tabs" id="tabs" aria-label="Choose a hill list"></nav>
 <p class="def" id="def"></p>
-<section class="install" id="install" hidden>
-  <button id="install-go" type="button">Install this app</button>
-  <p id="install-how" role="status">Puts all four lists on your phone or computer. The hills still open without a signal; the links need one.</p>
-</section>
-<details class="about">
-  <summary>About this site</summary>
-  <div>
-    <h3>About me</h3>
-    <p>My name is Emily Nordmann. I am a Professor of Evidence-Informed Education at the University of Glasgow, and I spend as much of my free time as I can hiking the hills and mountains of Scotland. I also very much like data and dicking about with AI.</p>
-    <p>I believe in being very transparent about my AI use, and in not ripping off the hard work of other people and claiming it as my own, which is why everything on this page links to something else.</p>
-    <h3>What it is</h3>
-    <p>A personal, non-commercial page that shows one hill each day from each of Scotland's hill lists: a Munro, a Corbett, a Fiona and a Donald. Each list runs in a fixed order, so every hill on it comes round once per cycle. It was put together with AI (Claude) and gives a few basic facts, then links out to the people who did the real work.</p>
-    <h3>What it is not</h3>
-    <ul>
-      <li>Not a route guide, and not safety or weather advice.</li>
-      <li>Not checked by a mountaineer or a Gaelic speaker, and it may contain errors. Check anything that matters against the linked sources.</li>
-      <li>Not connected to, or endorsed by, Walkhighlands or any other site it links to.</li>
-    </ul>
-    <h3>Sources</h3>
-    <ul>
-      <li>Names, heights, regions, hill pages and audio: <a href="https://www.walkhighlands.co.uk/munros/">Walkhighlands</a>. Rank by height is worked out from those heights, so hills of equal height share a rank.</li>
-      <li>Grid references, and the 226 Munro Tops with their parent Munros: Wikipedia's <a href="https://en.wikipedia.org/wiki/List_of_Munro_mountains">List of Munro mountains</a>, which draws on the <a href="https://www.hill-bagging.co.uk/">Database of British and Irish Hills</a>.</li>
-      <li>Corbetts, Fionas and Donalds: names, heights, regions and hill pages from Walkhighlands' own lists; grid references from Wikipedia's <a href="https://en.wikipedia.org/wiki/List_of_Corbett_mountains">List of Corbett mountains</a>, <a href="https://en.wikipedia.org/wiki/List_of_Graham_mountains">List of Graham mountains</a> (Walkhighlands calls the Grahams the Fionas) and <a href="https://en.wikipedia.org/wiki/List_of_Donald_mountains">List of Donald mountains</a>.</li>
-      <li>The list of 282 Munros: maintained by the <a href="https://www.smc.org.uk/">Scottish Mountaineering Club</a>.</li>
-      <li>What counts as a Munro, Corbett or Donald: the <a href="https://www.hill-bagging.co.uk/dobih/database-notes/">Database of British and Irish Hills</a>. What counts as a Fiona: <a href="https://fionaoutdoors.co.uk/2025/05/scottish-mountain-lists-defined-munros-munro-tops-corbetts-grahams-fionas-donalds">Fiona Outdoors</a>.</li>
-      <li>Photographs: <a href="https://www.geograph.org.uk/">Geograph</a>. Maps: <a href="https://www.openstreetmap.org/">OpenStreetMap</a>.</li>
-      <li>Range and area names that the search understands (Cuillin, Mamores, Fannichs and so on): assigned by AI.</li>
-      <li>Articles and blogs: chosen by AI from web search results, and credited to their authors beside each link.</li>
-    </ul>
-  </div>
-</details>
-<div class="give">
-  <p>This page relies heavily on Walkhighlands, a not-for-profit that depends on donations from its users.</p>
-  <a href="https://www.walkhighlands.co.uk/donate.shtml" target="_blank" rel="noopener">Donate to Walkhighlands</a>
-</div>
 <section>
-  <h1 id="name"></h1>
+  <p class="when"><b id="kind"></b> <span id="when"></span></p>
+  <h2 class="name" id="name"></h2>
   <div class="share">
-    <button id="share" type="button">Copy a link to this page</button>
-    <button id="send" type="button" hidden>Share</button>
+    <button id="share" type="button">Share</button>
     <span id="shared" role="status"></span>
     <input id="sharetext" type="text" readonly hidden aria-label="Link to this page">
   </div>
@@ -190,6 +154,10 @@ main{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env
   <div class="wide"><dt id="near-h">Nearest Munros</dt><dd id="near"></dd></div>
 </dl>
 
+<section class="install" id="install" hidden>
+  <button id="install-go" type="button">Install this app</button>
+  <p id="install-how" role="status">Puts all four lists on your phone or computer. The hills still open without a signal; the links need one.</p>
+</section>
 <section class="tops" id="tops-sec">
   <h2>Munro Tops on this hill</h2>
   <p id="topsnote"></p>
@@ -197,7 +165,11 @@ main{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env
 </section>
 
 <section class="links">
-  <h2>Read, hear and see more</h2>
+  <h2>Find out more</h2>
+  <div class="give">
+    <p>This page relies heavily on Walkhighlands, a not-for-profit that depends on donations from its users.</p>
+    <a href="https://www.walkhighlands.co.uk/donate.shtml" target="_blank" rel="noopener">Donate to Walkhighlands</a>
+  </div>
   <a class="src main" id="l-wh"><b>Routes and walk reports on Walkhighlands</b><span>Route descriptions, plus trip reports written by walkers who have climbed it</span></a>
   <a class="src" id="l-audio"><b>Hear the name and what it means</b><span>Walkhighlands audio of a native Gaelic speaker saying and translating the name</span></a>
   <a class="src" id="l-wiki"><b id="l-wiki-t">Wikipedia</b><span id="l-wiki-s"></span></a>
@@ -241,6 +213,33 @@ main{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env
   <p id="count" role="status"></p>
   <ul class="recent" id="all"></ul>
 </section>
+<details class="about">
+  <summary>About this site</summary>
+  <div>
+    <h3>About me</h3>
+    <p>My name is Emily Nordmann. I am a Professor of Evidence-Informed Education at the University of Glasgow, and I spend as much of my free time as I can hiking the hills and mountains of Scotland. I also very much like data and dicking about with AI.</p>
+    <p>I believe in being very transparent about my AI use, and in not ripping off the hard work of other people and claiming it as my own, which is why everything on this page links to something else.</p>
+    <h3>What it is</h3>
+    <p>A personal, non-commercial aggregator, like a news aggregator but for hills. It shows one hill each day from each of Scotland's hill lists: a Munro, a Corbett, a Fiona and a Donald. Each list runs in a fixed order, so every hill on it comes round once per cycle. It was put together with AI (Claude) and does not provide information of its own: the basic facts come from the sources below, and everything else is a link to the people who did the real work.</p>
+    <h3>What it is not</h3>
+    <ul>
+      <li>Not a route guide, and not safety or weather advice.</li>
+      <li>Not checked by a mountaineer or a Gaelic speaker, and it may contain errors. Check anything that matters against the linked sources.</li>
+      <li>Not connected to, or endorsed by, Walkhighlands or any other site it links to.</li>
+    </ul>
+    <h3>Sources</h3>
+    <ul>
+      <li>Names, heights, regions, hill pages and audio: <a href="https://www.walkhighlands.co.uk/munros/">Walkhighlands</a>. Rank by height is worked out from those heights, so hills of equal height share a rank.</li>
+      <li>Grid references, and the 226 Munro Tops with their parent Munros: Wikipedia's <a href="https://en.wikipedia.org/wiki/List_of_Munro_mountains">List of Munro mountains</a>, which draws on the <a href="https://www.hill-bagging.co.uk/">Database of British and Irish Hills</a>.</li>
+      <li>Corbetts, Fionas and Donalds: names, heights, regions and hill pages from Walkhighlands' own lists; grid references from Wikipedia's <a href="https://en.wikipedia.org/wiki/List_of_Corbett_mountains">List of Corbett mountains</a>, <a href="https://en.wikipedia.org/wiki/List_of_Graham_mountains">List of Graham mountains</a> (Walkhighlands calls the Grahams the Fionas) and <a href="https://en.wikipedia.org/wiki/List_of_Donald_mountains">List of Donald mountains</a>.</li>
+      <li>The list of 282 Munros: maintained by the <a href="https://www.smc.org.uk/">Scottish Mountaineering Club</a>.</li>
+      <li>What counts as a Munro, Corbett or Donald: the <a href="https://www.hill-bagging.co.uk/dobih/database-notes/">Database of British and Irish Hills</a>. What counts as a Fiona: <a href="https://fionaoutdoors.co.uk/2025/05/scottish-mountain-lists-defined-munros-munro-tops-corbetts-grahams-fionas-donalds">Fiona Outdoors</a>.</li>
+      <li>Photographs: <a href="https://www.geograph.org.uk/">Geograph</a>. Maps: <a href="https://www.openstreetmap.org/">OpenStreetMap</a>.</li>
+      <li>Range and area names that the search understands (Cuillin, Mamores, Fannichs and so on): assigned by AI.</li>
+      <li>Articles and blogs: chosen by AI from web search results, and credited to their authors beside each link.</li>
+    </ul>
+  </div>
+</details>
 
 </main>
 

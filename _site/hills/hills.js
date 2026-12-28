@@ -158,6 +158,7 @@ function use(k,quiet){
   const reg=$('reg');while(reg.options.length>1)reg.remove(1);reg.value='';$('q').value='';
   [...new Set(M.map(m=>m[3]))].sort().forEach(r=>{const o=document.createElement('option');o.value=o.textContent=r;reg.append(o)});
   const df=DEF[k];if($('def'))$('def').innerHTML=`<b>${df[0]}</b> ${df[1]} Source: <a href="${df[2][1]}" target="_blank" rel="noopener">${df[2][0]}</a>.`;
+  if($('kind'))$('kind').textContent=L.one+':';
   $('rand').textContent='Random '+L.one;$('browse-h').textContent=`Browse all ${N} ${L.many}`;$('near-h').textContent='Nearest '+L.many;
   $('lo-t').textContent=`${L.lo} m, the ${L.one} threshold`;$('hi-t').textContent=`${top[1].replace(/ \(.*/,'')} ${top[2].toLocaleString('en-GB')} m`;
   document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
@@ -176,17 +177,19 @@ function list(){
 ['q','reg','sort'].forEach(id=>$(id).addEventListener(id==='q'?'input':'change',list));
 $('all').onclick=e=>{const b=e.target.closest('button');if(b)go({random:+b.dataset.i,label:'Chosen from the list'})};
 
-// Copy or share a link that opens the hill on show
+// Share a link that opens the hill on show: the device's own share sheet, or a copied link where there is none
 const hillLink=()=>`${LINK}#${LK==='munros'?'':LK+'-'}${M[shown][0]}`;
 const hillText=()=>`${M[shown][1]}, ${M[shown][2].toLocaleString('en-GB')} m. ${L.one} of the day`;
-$('share').onclick=async()=>{
+async function copy(){
   const text=`${hillText()}: ${hillLink()}`;
-  try{await navigator.clipboard.writeText(text);$('shared').textContent='Copied. Paste it into a message.'}
+  try{await navigator.clipboard.writeText(text);$('shared').textContent='Link copied. Paste it into a message.'}
   catch(_){const b=$('sharetext');b.value=text;b.hidden=false;b.focus();b.select();$('shared').textContent='Copying was blocked. Select the text below and copy it.'}
+}
+$('share').onclick=async()=>{
+  if(!navigator.share)return copy();
+  try{await navigator.share({title:M[shown][1],text:hillText(),url:hillLink()})}
+  catch(e){if(e.name!=='AbortError')copy()}
 };
-// The phone's own share sheet, where there is one
-if(navigator.share){$('send').hidden=false;
-  $('send').onclick=()=>navigator.share({title:M[shown][1],text:hillText(),url:hillLink()}).catch(()=>{})}
 // A link ending in #slug opens that Munro
 function fromHash(){let h=location.hash.slice(1),k='munros';
   for(const x of Object.keys(DATA))if(x!=='munros'&&h.startsWith(x+'-')){k=x;h=h.slice(x.length+1)}

@@ -2,7 +2,7 @@
   "id": "/hills/",
   "name": "Hill of the day",
   "short_name": "Hill of the day",
-  "description": "A Munro, a Corbett, a Fiona and a Donald each day, with links to the people who write about them.",
+  "description": "Like a news aggregator, but for Scotland's hills. Each day it picks one hill from each of four lists and links to the people who walk, photograph and write about it.",
   "lang": "en-GB",
   "start_url": "./",
   "scope": "./",
